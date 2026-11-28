@@ -34,7 +34,7 @@
     <link rel="alternate" type="application/rss+xml" title="FixMyError.net: Recently Added Errors" href="../feed.xml">
     <meta name="theme-color" content="#0d1117">
     <link rel="stylesheet" href="../assets/site.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Apollo Client: Missing field 'x' while writing result to the cache","name":"Apollo Client: Missing field 'x' while writing result to the cache","description":"The normalised cache stores objects by id and typename, and the response left out a field the cache needed, usually because one query selects a subset that…","url":"https://fixmyerror.net/errors/apollo-missing-field-writing-result.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/apollo-missing-field-writing-result.html"},"inLanguage":"en-GB","articleSection":"GraphQL","proficiencyLevel":"Expert","datePublished":"2026-09-09","dateModified":"2026-11-19","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://www.apollographql.com/docs/react/caching/cache-configuration"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Apollo Client: Missing field 'x' while writing result to the cache","name":"Apollo Client: Missing field 'x' while writing result to the cache","description":"The normalised cache stores objects by id and typename, and the response left out a field the cache needed, usually because one query selects a subset that…","url":"https://fixmyerror.net/errors/apollo-missing-field-writing-result.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/apollo-missing-field-writing-result.html"},"inLanguage":"en-GB","articleSection":"GraphQL","proficiencyLevel":"Expert","datePublished":"2026-09-09","dateModified":"2026-11-28","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://www.apollographql.com/docs/react/caching/cache-configuration"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fixmyerror.net/"},{"@type":"ListItem","position":2,"name":"GraphQL errors","item":"https://fixmyerror.net/categories/graphql.html"},{"@type":"ListItem","position":3,"name":"Apollo Client: Missing field 'x' while writing result to the cache","item":"https://fixmyerror.net/errors/apollo-missing-field-writing-result.html"}]}</script>
 </head>
 <body>
@@ -126,14 +126,14 @@ cache.writeQuery({ query: ORDERS, data })</code></pre>
             <ul class="link-list">
                 <li><a href="../errors/apollo-could-not-find-client-in-context.html">Apollo Client: Could not find &quot;client&quot; in the context or passed in as an option<span class="sub">A useQuery or useMutation hook ran outside an ApolloProvider. When the provider clearly wraps…</span></a></li>
                 <li><a href="../errors/apollo-server-post-body-missing.html">Apollo Server: POST body missing, invalid Content-Type<span class="sub">Apollo Server 4 does not parse request bodies itself, so the Express integration needs…</span></a></li>
+                <li><a href="../errors/apollo-cache-data-may-be-lost-when-replacing-field.html">Cache data may be lost when replacing the posts field of a Query object.<span class="sub">Apollo Client warns when a query result overwrites a list or object field in the normalised…</span></a></li>
                 <li><a href="../errors/graphql-abstract-type-must-resolve-to-object-type.html">GraphQL: Abstract type &quot;SearchResult&quot; must resolve to an Object type at runtime<span class="sub">A field returns a union or interface, and the server could not work out which concrete type a…</span></a></li>
                 <li><a href="../errors/graphql-cannot-query-field-on-type.html">GraphQL: Cannot query field &quot;email&quot; on type &quot;User&quot;<span class="sub">The server&#039;s schema has no field by that name on that type, so the query fails validation…</span></a></li>
                 <li><a href="../errors/graphql-cannot-return-null-for-non-nullable-field.html">GraphQL: Cannot return null for non-nullable field<span class="sub">A resolver returned null where the schema promised a value. GraphQL then propagates the…</span></a></li>
                 <li><a href="../errors/graphql-circular-fragment.html">GraphQL: Cannot spread fragment within itself<span class="sub">A fragment references itself directly or indirectly, creating a circular reference. GraphQL…</span></a></li>
                 <li><a href="../errors/graphql-cannot-use-graphqlschema-from-another-module.html">GraphQL: Cannot use GraphQLSchema from another module or realm<span class="sub">Two copies of the graphql package are installed, so the schema was built with one and…</span></a></li>
-                <li><a href="../errors/graphql-field-type-mismatch.html">GraphQL: Expected type X, found Y<span class="sub">A variable or argument type does not match the schema definition. For example, passing a…</span></a></li>
             </ul>
-            <p style="margin-top:14px"><a href="../categories/graphql.html">See all 22 GraphQL errors →</a></p>
+            <p style="margin-top:14px"><a href="../categories/graphql.html">See all 25 GraphQL errors →</a></p>
         </section>
 
             <section class="block">
@@ -147,10 +147,10 @@ cache.writeQuery({ query: ORDERS, data })</code></pre>
                     <li><a href="../categories/python.html"><span class="card-title">Python <span class="card-count">35</span></span><span class="card-desc">Imports, virtual environments, encoding, concurrency and dependency conflicts.</span></a></li>
                     <li><a href="../categories/kubernetes.html"><span class="card-title">Kubernetes <span class="card-count">34</span></span><span class="card-desc">CrashLoopBackOff, ImagePullBackOff, OOMKilled, RBAC, scheduling and storage.</span></a></li>
                     <li><a href="../categories/docker.html"><span class="card-title">Docker <span class="card-count">27</span></span><span class="card-desc">Daemon connectivity, disk space, image pulls, ports and architecture mismatches.</span></a></li>
-                    <li><a href="../categories/system.html"><span class="card-title">System <span class="card-count">26</span></span><span class="card-desc">Disk space, systemd units, file descriptors, OOM killer and scheduled jobs.</span></a></li>
-                    <li><a href="../categories/cloud.html"><span class="card-title">Cloud <span class="card-count">25</span></span><span class="card-desc">IAM permissions, quotas, service limits and credential failures.</span></a></li>
-                    <li><a href="../categories/go.html"><span class="card-title">Go <span class="card-count">25</span></span><span class="card-desc">Nil map assignment, concurrent map access, context cancellation and deadlocks.</span></a></li>
-                    <li><a href="../categories/rust.html"><span class="card-title">Rust <span class="card-count">25</span></span><span class="card-desc">Borrow checker, ownership moves, trait bounds and lifetime mismatches.</span></a></li>
+                    <li><a href="../categories/api.html"><span class="card-title">API <span class="card-count">26</span></span><span class="card-desc">Auth headers, payload limits, versioning, idempotency and webhook signatures.</span></a></li>
+                    <li><a href="../categories/dns.html"><span class="card-title">DNS <span class="card-count">26</span></span><span class="card-desc">NXDOMAIN, SERVFAIL, timeouts, propagation and delegation problems.</span></a></li>
+                    <li><a href="../categories/git.html"><span class="card-title">Git <span class="card-count">26</span></span><span class="card-desc">Merge conflicts, rejected pushes, detached HEAD, LFS and repository corruption.</span></a></li>
+                    <li><a href="../categories/ingress.html"><span class="card-title">Ingress <span class="card-count">26</span></span><span class="card-desc">404 default backend, missing TLS secrets, IngressClass and path matching.</span></a></li>
                 </ul>
             </section>
 
@@ -198,7 +198,7 @@ cache.writeQuery({ query: ORDERS, data })</code></pre>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>FixMyError.net has 1443 documented errors across 57 categories. Last updated 19 November 2026.</p>
+                <p>FixMyError.net has 1479 documented errors across 57 categories. Last updated 28 November 2026.</p>
                 <p>Commands and configuration shown here are starting points, not guarantees. Always understand a command before running it in production.</p>
             </div>
         </div>

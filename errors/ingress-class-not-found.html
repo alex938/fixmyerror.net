@@ -34,7 +34,7 @@
     <link rel="alternate" type="application/rss+xml" title="FixMyError.net: Recently Added Errors" href="../feed.xml">
     <meta name="theme-color" content="#0d1117">
     <link rel="stylesheet" href="../assets/site.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"IngressClass not found","name":"IngressClass not found","description":"The specified IngressClass does not exist or no ingress controller is installed that handles that class. Includes a copy-paste fix and how to diagnose it.","url":"https://fixmyerror.net/errors/ingress-class-not-found.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/ingress-class-not-found.html"},"inLanguage":"en-GB","articleSection":"Ingress","proficiencyLevel":"Expert","datePublished":"2026-02-11","dateModified":"2026-11-19","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://kubernetes.io/docs/concepts/services-networking/ingress/#ingress-class"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"IngressClass not found","name":"IngressClass not found","description":"The specified IngressClass does not exist or no ingress controller is installed that handles that class. Includes a copy-paste fix and how to diagnose it.","url":"https://fixmyerror.net/errors/ingress-class-not-found.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/ingress-class-not-found.html"},"inLanguage":"en-GB","articleSection":"Ingress","proficiencyLevel":"Expert","datePublished":"2026-02-11","dateModified":"2026-11-28","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://kubernetes.io/docs/concepts/services-networking/ingress/#ingress-class"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fixmyerror.net/"},{"@type":"ListItem","position":2,"name":"Ingress errors","item":"https://fixmyerror.net/categories/ingress.html"},{"@type":"ListItem","position":3,"name":"IngressClass not found","item":"https://fixmyerror.net/errors/ingress-class-not-found.html"}]}</script>
 </head>
 <body>
@@ -120,12 +120,12 @@ helm install ingress-nginx ingress-nginx/ingress-nginx</code></pre>
                 <li><a href="../errors/cert-manager-acme-ratelimited-too-many-certificates.html">cert-manager: 429 urn:ietf:params:acme:error:rateLimited: too many certificates<span class="sub">Let&#039;s Encrypt has stopped issuing for this name, and cert-manager is only relaying the…</span></a></li>
                 <li><a href="../errors/cert-manager-failed-to-determine-a-valid-solver-configuration.html">cert-manager: Failed to determine a valid solver configuration<span class="sub">None of the solvers on the Issuer matches the domains being requested, so cert-manager has no…</span></a></li>
                 <li><a href="../errors/certmanager-challenge-pending.html">cert-manager: Order is pending / challenge failed to propagate<span class="sub">cert-manager created an ACME order but the challenge never validated. For HTTP-01 the…</span></a></li>
+                <li><a href="../errors/gateway-api-gateway-programmed-false-addressnotassigned.html">Gateway API: Gateway Programmed=False, reason AddressNotAssigned<span class="sub">The controller accepted the Gateway but could not give it an address, so it has no IP or…</span></a></li>
                 <li><a href="../errors/gateway-api-httproute-no-matching-parent.html">Gateway API: HTTPRoute Accepted=False, reason NoMatchingParent<span class="sub">The HTTPRoute names a Gateway in parentRefs, but no listener on that Gateway will take it, so…</span></a></li>
                 <li><a href="../errors/gateway-api-httproute-resolvedrefs-refnotpermitted.html">Gateway API: HTTPRoute ResolvedRefs=False, reason RefNotPermitted<span class="sub">The route was accepted by the Gateway but one of its backendRefs points at a Service in a…</span></a></li>
-                <li><a href="../errors/ingress-nginx-plain-http-request-sent-to-https-port.html">ingress-nginx: 400 The plain HTTP request was sent to HTTPS port<span class="sub">The controller is speaking plain HTTP to a backend that only accepts HTTPS, and the backend&#039;s…</span></a></li>
-                <li><a href="../errors/ingress-nginx-annotation-group-contains-risky-annotation.html">ingress-nginx: annotation group ServerSnippet contains risky annotation<span class="sub">The admission webhook refused the Ingress because one of its annotations is rated above the…</span></a></li>
+                <li><a href="../errors/gateway-api-listener-resolvedrefs-invalidcertificateref.html">Gateway API: Listener ResolvedRefs=False, reason InvalidCertificateRef<span class="sub">An HTTPS listener points at a certificate the controller cannot use: the Secret does not…</span></a></li>
             </ul>
-            <p style="margin-top:14px"><a href="../categories/ingress.html">See all 23 Ingress errors →</a></p>
+            <p style="margin-top:14px"><a href="../categories/ingress.html">See all 26 Ingress errors →</a></p>
         </section>
 
             <section class="block">
@@ -139,10 +139,10 @@ helm install ingress-nginx ingress-nginx/ingress-nginx</code></pre>
                     <li><a href="../categories/python.html"><span class="card-title">Python <span class="card-count">35</span></span><span class="card-desc">Imports, virtual environments, encoding, concurrency and dependency conflicts.</span></a></li>
                     <li><a href="../categories/kubernetes.html"><span class="card-title">Kubernetes <span class="card-count">34</span></span><span class="card-desc">CrashLoopBackOff, ImagePullBackOff, OOMKilled, RBAC, scheduling and storage.</span></a></li>
                     <li><a href="../categories/docker.html"><span class="card-title">Docker <span class="card-count">27</span></span><span class="card-desc">Daemon connectivity, disk space, image pulls, ports and architecture mismatches.</span></a></li>
-                    <li><a href="../categories/system.html"><span class="card-title">System <span class="card-count">26</span></span><span class="card-desc">Disk space, systemd units, file descriptors, OOM killer and scheduled jobs.</span></a></li>
-                    <li><a href="../categories/cloud.html"><span class="card-title">Cloud <span class="card-count">25</span></span><span class="card-desc">IAM permissions, quotas, service limits and credential failures.</span></a></li>
-                    <li><a href="../categories/go.html"><span class="card-title">Go <span class="card-count">25</span></span><span class="card-desc">Nil map assignment, concurrent map access, context cancellation and deadlocks.</span></a></li>
-                    <li><a href="../categories/rust.html"><span class="card-title">Rust <span class="card-count">25</span></span><span class="card-desc">Borrow checker, ownership moves, trait bounds and lifetime mismatches.</span></a></li>
+                    <li><a href="../categories/api.html"><span class="card-title">API <span class="card-count">26</span></span><span class="card-desc">Auth headers, payload limits, versioning, idempotency and webhook signatures.</span></a></li>
+                    <li><a href="../categories/dns.html"><span class="card-title">DNS <span class="card-count">26</span></span><span class="card-desc">NXDOMAIN, SERVFAIL, timeouts, propagation and delegation problems.</span></a></li>
+                    <li><a href="../categories/git.html"><span class="card-title">Git <span class="card-count">26</span></span><span class="card-desc">Merge conflicts, rejected pushes, detached HEAD, LFS and repository corruption.</span></a></li>
+                    <li><a href="../categories/messagequeue.html"><span class="card-title">MessageQueue <span class="card-count">26</span></span><span class="card-desc">Kafka, RabbitMQ, SQS, NATS and Celery: lag, rebalancing and poison messages.</span></a></li>
                 </ul>
             </section>
 
@@ -190,7 +190,7 @@ helm install ingress-nginx ingress-nginx/ingress-nginx</code></pre>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>FixMyError.net has 1443 documented errors across 57 categories. Last updated 19 November 2026.</p>
+                <p>FixMyError.net has 1479 documented errors across 57 categories. Last updated 28 November 2026.</p>
                 <p>Commands and configuration shown here are starting points, not guarantees. Always understand a command before running it in production.</p>
             </div>
         </div>

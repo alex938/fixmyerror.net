@@ -6,8 +6,296 @@
     <atom:link href="https://fixmyerror.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Newly added developer and infrastructure error fixes on FixMyError.net.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>[Violation] &apos;click&apos; handler took 412ms</title>
+      <link>https://fixmyerror.net/errors/chrome-violation-handler-took-ms.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/chrome-violation-handler-took-ms.html</guid>
+      <category>Performance</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Chrome logs this at the Verbose level when an event handler or timer callback holds the main thread for too long. Nothing has failed, but while that handler runs the page cannot paint or respond to input, which is exactly what Interaction to Next Paint measures. The usual causes are reading and…</description>
+    </item>
+    <item>
+      <title>bash: warning: here-document at line 5 delimited by end-of-file (wanted `EOF&apos;)</title>
+      <link>https://fixmyerror.net/errors/bash-here-document-delimited-by-end-of-file.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/bash-here-document-delimited-by-end-of-file.html</guid>
+      <category>Shell</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Bash reached the end of the script without finding the line that closes the heredoc, so everything after &lt;&lt;EOF became input to the command. The closing word has to be alone on its line and match exactly: an indented EOF, a trailing space or a Windows carriage return all stop it matching. With…</description>
+    </item>
+    <item>
+      <title>CAA record for example.com prevents issuance</title>
+      <link>https://fixmyerror.net/errors/caa-record-prevents-issuance.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/caa-record-prevents-issuance.html</guid>
+      <category>DNS</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Before issuing, a public CA must check the domain&apos;s CAA records, which list the CAs allowed to issue for it. Someone added a record naming only your previous CA, or your DNS host added one, and the CA you are asking now is not on the list. The lookup climbs the tree, so a CAA record on the parent…</description>
+    </item>
+    <item>
+      <title>Cache data may be lost when replacing the posts field of a Query object.</title>
+      <link>https://fixmyerror.net/errors/apollo-cache-data-may-be-lost-when-replacing-field.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/apollo-cache-data-may-be-lost-when-replacing-field.html</guid>
+      <category>GraphQL</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Apollo Client warns when a query result overwrites a list or object field in the normalised cache and it has not been told whether the old and new values should be merged. Without a merge function it simply replaces, which is right for a refetch and wrong for pagination, where page two quietly…</description>
+    </item>
+    <item>
+      <title>clocksource: Marking clocksource &apos;tsc&apos; as unstable because the skew is too large</title>
+      <link>https://fixmyerror.net/errors/clocksource-marking-tsc-unstable-skew-too-large.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/clocksource-marking-tsc-unstable-skew-too-large.html</guid>
+      <category>Performance</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The kernel&apos;s clocksource watchdog compared the TSC with another timer, saw them drift apart and switched the system clock to a slower source such as hpet or acpi_pm. Every time lookup, which databases, JVMs and tracers do millions of times a second, then becomes a slow hardware read instead of a…</description>
+    </item>
+    <item>
+      <title>Cloudflare Error 1016: Origin DNS error</title>
+      <link>https://fixmyerror.net/errors/cloudflare-1016-origin-dns-error.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/cloudflare-1016-origin-dns-error.html</guid>
+      <category>Proxy</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Cloudflare could not resolve the hostname it is meant to forward the request to. Usually the proxied record is a CNAME pointing at something that no longer exists, a deleted load balancer, Heroku app or storage bucket, or an A record was removed while the hostname still routes through Cloudflare…</description>
+    </item>
+    <item>
+      <title>Composer: php-http/discovery contains a Composer plugin which is blocked</title>
+      <link>https://fixmyerror.net/errors/composer-plugin-blocked-by-allow-plugins-config.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/composer-plugin-blocked-by-allow-plugins-config.html</guid>
+      <category>PHP</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Since Composer 2.2 a plugin only runs if composer.json says it may, because a plugin executes code during every install. In a terminal Composer asks; in CI, a Docker build or with --no-interaction there is nobody to answer, so the install stops. That is why it works on your laptop and fails in the…</description>
+    </item>
+    <item>
+      <title>dig: ;; WARNING: recursion requested but not available</title>
+      <link>https://fixmyerror.net/errors/dig-warning-recursion-requested-but-not-available.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/dig-warning-recursion-requested-but-not-available.html</guid>
+      <category>DNS</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>dig asks for recursion by default, and the server answered without the RA flag, meaning it will only answer for zones it hosts. Either you queried an authoritative-only nameserver, which is behaving correctly, or a resolver whose ACL does not include your address. The status line tells them apart…</description>
+    </item>
+    <item>
+      <title>Gateway API: Gateway Programmed=False, reason AddressNotAssigned</title>
+      <link>https://fixmyerror.net/errors/gateway-api-gateway-programmed-false-addressnotassigned.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/gateway-api-gateway-programmed-false-addressnotassigned.html</guid>
+      <category>Ingress</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The controller accepted the Gateway but could not give it an address, so it has no IP or hostname and no traffic can reach it. Most implementations create a LoadBalancer Service behind each Gateway, and that Service is stuck pending: no cloud load balancer controller, an empty IP pool on bare…</description>
+    </item>
+    <item>
+      <title>Gateway API: Listener ResolvedRefs=False, reason InvalidCertificateRef</title>
+      <link>https://fixmyerror.net/errors/gateway-api-listener-resolvedrefs-invalidcertificateref.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/gateway-api-listener-resolvedrefs-invalidcertificateref.html</guid>
+      <category>Ingress</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>An HTTPS listener points at a certificate the controller cannot use: the Secret does not exist, is not of type kubernetes.io/tls, or holds a key pair that does not parse. The Gateway itself can still report Accepted, so routes attach and plain HTTP works while TLS on that one listener fails…</description>
+    </item>
+    <item>
+      <title>git: error: unable to create file src/...: Filename too long</title>
+      <link>https://fixmyerror.net/errors/git-unable-to-create-file-filename-too-long.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/git-unable-to-create-file-filename-too-long.html</guid>
+      <category>Git</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Git for Windows sticks to the old 260 character MAX_PATH limit unless told otherwise, so a deep node_modules tree or long Java package path that clones fine on Linux and macOS fails on checkout. The limit covers the whole path including the folder you cloned into, which is why it works for a…</description>
+    </item>
+    <item>
+      <title>git: The following untracked working tree files would be overwritten by checkout</title>
+      <link>https://fixmyerror.net/errors/git-untracked-working-tree-files-would-be-overwritten.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/git-untracked-working-tree-files-would-be-overwritten.html</guid>
+      <category>Git</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The branch you are switching to, or merging in, tracks a file that exists in your working tree as untracked, and Git will not destroy something it has no copy of. It typically happens when a file is ignored on one branch and committed on another, or when a build produced output that the other…</description>
+    </item>
+    <item>
+      <title>git: warning: in the working copy of &apos;app.js&apos;, LF will be replaced by CRLF</title>
+      <link>https://fixmyerror.net/errors/git-lf-will-be-replaced-by-crlf.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/git-lf-will-be-replaced-by-crlf.html</guid>
+      <category>Git</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Git is telling you that its line ending settings will convert this file the next time it writes it out, not that anything is broken. On Windows core.autocrlf=true stores LF in the repository and writes CRLF to disk, so a file that arrives with LF triggers the warning. It turns into a real problem…</description>
+    </item>
+    <item>
+      <title>Google Maps JavaScript API error: RefererNotAllowedMapError</title>
+      <link>https://fixmyerror.net/errors/google-maps-referernotallowedmaperror.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/google-maps-referernotallowedmaperror.html</guid>
+      <category>API</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The API key has website restrictions and the page&apos;s URL does not match any of them. The console message ends with the exact URL to authorise, which is the one to copy. Common misses are the bare domain without www, a different port or scheme on staging, a pattern without the trailing /*, and…</description>
+    </item>
+    <item>
+      <title>GraphQL: Expected Iterable, but did not find one for field &quot;Query.users&quot;.</title>
+      <link>https://fixmyerror.net/errors/graphql-expected-iterable-but-did-not-find-one.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/graphql-expected-iterable-but-did-not-find-one.html</guid>
+      <category>GraphQL</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The schema says the field is a list, but the resolver returned something that is not one: a single object, a wrapper such as { rows: [...] } or { items: [...] }, or a promise of either. The query validates fine because validation only looks at the schema, so the error appears only when the…</description>
+    </item>
+    <item>
+      <title>GraphQL: Fields &quot;user&quot; conflict because they have differing arguments</title>
+      <link>https://fixmyerror.net/errors/graphql-fields-conflict-because-they-have-differing-arguments.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/graphql-fields-conflict-because-they-have-differing-arguments.html</guid>
+      <category>GraphQL</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A response can only hold one value under each key, so the spec rejects a query that selects the same key twice in one selection set with different arguments. It usually happens when two fragments are spread side by side and both ask for user, one with id 1 and one with id 2, so neither fragment is…</description>
+    </item>
+    <item>
+      <title>IllegalStateException: Duplicate key 42 (attempted merging values a and b)</title>
+      <link>https://fixmyerror.net/errors/java-collectors-tomap-duplicate-key.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/java-collectors-tomap-duplicate-key.html</guid>
+      <category>Java</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Collectors.toMap() without a merge function throws as soon as two stream elements produce the same key, and since Java 9 the message names the key and both values. The code passes every test and then a real dataset turns up two rows with the same email or id, so it looks intermittent. Decide what…</description>
+    </item>
+    <item>
+      <title>Java: error: package javax.servlet.http does not exist</title>
+      <link>https://fixmyerror.net/errors/java-package-javax-servlet-http-does-not-exist.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/java-package-javax-servlet-http-does-not-exist.html</guid>
+      <category>Java</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Jakarta EE 9 renamed the enterprise javax packages to jakarta, and Spring Boot 3, Tomcat 10 and Jetty 11 onwards only ship the new names. Your code, or a library it uses, still imports javax.servlet, so after the upgrade it stops compiling, or an old dependency fails at runtime with…</description>
+    </item>
+    <item>
+      <title>Kafka: TimeoutException: Topic orders not present in metadata after 60000 ms.</title>
+      <link>https://fixmyerror.net/errors/kafka-topic-not-present-in-metadata-after-60000-ms.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/kafka-topic-not-present-in-metadata-after-60000-ms.html</guid>
+      <category>MessageQueue</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The producer waited max.block.ms for the cluster to say where the topic&apos;s partitions live and never got an answer it could use. Either the topic does not exist and auto-creation is off, or the client cannot reach the brokers it gets redirected to (advertised.listeners naming an internal hostname…</description>
+    </item>
+    <item>
+      <title>Laravel: Route [login] not defined.</title>
+      <link>https://fixmyerror.net/errors/laravel-route-login-not-defined.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/laravel-route-login-not-defined.html</guid>
+      <category>PHP</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The auth middleware sends unauthenticated visitors to the route named login, and this app has no route by that name. It shows up in API-only apps, after removing a starter kit, and most often when an API request with a missing or expired token is treated as a browser visit because it did not send…</description>
+    </item>
+    <item>
+      <title>Local (127.0.0.53) DNS resolver found in resolv.conf and containers can&apos;t use it</title>
+      <link>https://fixmyerror.net/errors/docker-local-dns-resolver-found-in-resolv-conf.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/docker-local-dns-resolver-found-in-resolv-conf.html</guid>
+      <category>DNS</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Docker builds a container&apos;s resolv.conf from the host&apos;s, but 127.0.0.53 is systemd-resolved listening on the host&apos;s loopback, and a container has a loopback of its own. Docker drops the address and falls back to Google&apos;s public resolvers, so public names work while internal and VPN-only names…</description>
+    </item>
+    <item>
+      <title>Microsoft Graph: Access token validation failure. Invalid audience.</title>
+      <link>https://fixmyerror.net/errors/microsoft-graph-access-token-validation-failure-invalid-audience.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/microsoft-graph-access-token-validation-failure-invalid-audience.html</guid>
+      <category>API</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Graph only accepts tokens issued for Graph itself, so the aud claim must be https://graph.microsoft.com or Graph&apos;s app id, 00000003-0000-0000-c000-000000000000. The usual mistake is sending a token requested for your own API, sending the ID token, or asking for a scope like api://my-app/.default…</description>
+    </item>
+    <item>
+      <title>nginx: [warn] could not build optimal proxy_headers_hash, you should increase</title>
+      <link>https://fixmyerror.net/errors/nginx-could-not-build-optimal-proxy-headers-hash.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/nginx-could-not-build-optimal-proxy-headers-hash.html</guid>
+      <category>Proxy</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>nginx keeps the headers it sets or hides when proxying in a hash table, and with the defaults of 512 entries and 64 byte buckets they did not fit, so it settled for a less efficient layout. It is a warning, nothing is broken, and it tends to appear once a config gathers many proxy_set_header or…</description>
+    </item>
+    <item>
+      <title>nginx: upstream prematurely closed connection while reading response header</title>
+      <link>https://fixmyerror.net/errors/nginx-upstream-prematurely-closed-connection.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/nginx-upstream-prematurely-closed-connection.html</guid>
+      <category>Proxy</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>nginx sent the request, then the backend closed the socket before a complete response header came back, so the client gets a 502. The backend gave up mid-request: a worker crashed or was OOM-killed, it hit its own timeout, or it closed an idle keepalive connection at the moment nginx reused it…</description>
+    </item>
+    <item>
+      <title>perf: interrupt took too long (2504 &gt; 2500), lowering kernel.perf_event_max</title>
+      <link>https://fixmyerror.net/errors/perf-interrupt-took-too-long-lowering-max-sample-rate.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/perf-interrupt-took-too-long-lowering-max-sample-rate.html</guid>
+      <category>Performance</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A kernel message, not an application error. The perf subsystem measured its sampling interrupt taking longer than its CPU budget and lowered kernel.perf_event_max_sample_rate so that profiling cannot eat the machine. It appears on busy or virtualised hosts even when nobody is running perf, because…</description>
+    </item>
+    <item>
+      <title>PHP: Uncaught TypeError: Unsupported operand types: string + int</title>
+      <link>https://fixmyerror.net/errors/php-8-unsupported-operand-types-string-int.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/php-8-unsupported-operand-types-string-int.html</guid>
+      <category>PHP</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>PHP 8 stopped quietly treating non-numeric strings as zero in arithmetic. Where PHP 7 warned &quot;A non-numeric value encountered&quot; and carried on, PHP 8 throws, so code that adds up an empty form field or a value like &quot;n/a&quot; now stops dead. Strings with a leading number such as &quot;12 items&quot; still work…</description>
+    </item>
+    <item>
+      <title>RabbitMQ: missed heartbeats from client, timeout: 60s</title>
+      <link>https://fixmyerror.net/errors/rabbitmq-missed-heartbeats-from-client.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/rabbitmq-missed-heartbeats-from-client.html</guid>
+      <category>MessageQueue</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The broker heard nothing from the client for the whole negotiated heartbeat timeout, so it closed the connection. Most often the client is alive but its connection thread is busy: a single-threaded consumer such as Pika&apos;s BlockingConnection running a long job inside the callback cannot send…</description>
+    </item>
+    <item>
+      <title>RabbitMQ: NOT_FOUND - no queue &apos;orders&apos; in vhost &apos;/&apos;</title>
+      <link>https://fixmyerror.net/errors/rabbitmq-not-found-no-queue-in-vhost.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/rabbitmq-not-found-no-queue-in-vhost.html</guid>
+      <category>MessageQueue</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The channel tried to consume from, bind or passively declare a queue that does not exist in that virtual host, and the broker closed the channel with a 404. Queues belong to a vhost, so a client connected to / cannot see one created in /prod. It is also common after a broker restart, when a…</description>
+    </item>
+    <item>
+      <title>sh: 1: Syntax error: &quot;(&quot; unexpected</title>
+      <link>https://fixmyerror.net/errors/sh-syntax-error-unexpected-dash.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/sh-syntax-error-unexpected-dash.html</guid>
+      <category>Shell</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The script is being run by dash, not bash. On Debian and Ubuntu /bin/sh is dash, a strict POSIX shell that rejects bash-only syntax such as arrays, function foo() and process substitution with this message. That is why ./script.sh with a bash shebang works but sh script.sh, a #!/bin/sh line, cron…</description>
+    </item>
+    <item>
+      <title>Stripe: This API call cannot be made with a publishable API key.</title>
+      <link>https://fixmyerror.net/errors/stripe-api-call-cannot-be-made-with-publishable-key.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/stripe-api-call-cannot-be-made-with-publishable-key.html</guid>
+      <category>API</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The request was authenticated with a pk_ key, which is meant to be public and can only do the handful of things a browser needs, such as tokenising card details and confirming payments through Stripe.js. Creating customers, PaymentIntents, refunds and the rest needs the sk_ secret key and has to…</description>
+    </item>
+    <item>
+      <title>The dependencies of some of the beans in the application context form a cycle:</title>
+      <link>https://fixmyerror.net/errors/spring-boot-dependencies-of-beans-form-a-cycle.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/spring-boot-dependencies-of-beans-form-a-cycle.html</guid>
+      <category>Java</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Since Spring Boot 2.6 circular references between beans are refused by default, so an app that relied on Spring quietly resolving A needs B needs A through field injection now fails at startup. The report draws the loop, which tells you exactly which constructors or fields to change. An upgrade…</description>
+    </item>
+    <item>
+      <title>tput: No value for $TERM and no -T specified</title>
+      <link>https://fixmyerror.net/errors/tput-no-value-for-term-and-no-t-specified.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/tput-no-value-for-term-and-no-t-specified.html</guid>
+      <category>Shell</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>tput looks up what the terminal can do using $TERM, and in a CI job, cron, docker run without -t or an ssh command there is no terminal, so TERM is unset. A script that calls tput for colours or clear then prints this on every call, and under set -e it can stop the run altogether. It works on your…</description>
+    </item>
+    <item>
+      <title>TypeScript: An import path can only end with a &apos;.ts&apos; extension when</title>
+      <link>https://fixmyerror.net/errors/ts5097-import-path-can-only-end-with-ts-extension.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/ts5097-import-path-can-only-end-with-ts-extension.html</guid>
+      <category>TypeScript</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>You wrote import &apos;./util.ts&apos;, which Deno, Bun, Vite and Node&apos;s type stripping all accept, but tsc refuses it because the JavaScript it emits would still point at a .ts file that will not exist. The allowImportingTsExtensions option lifts the rule, but only when tsc is not emitting code, so it…</description>
+    </item>
+    <item>
+      <title>TypeScript: Do you need to change your target library? Try changing the &apos;lib&apos;</title>
+      <link>https://fixmyerror.net/errors/ts2550-do-you-need-to-change-your-target-library.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/ts2550-do-you-need-to-change-your-target-library.html</guid>
+      <category>TypeScript</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The method exists at runtime but the compiler has no declaration for it, because the built-in types it loads come from lib, which defaults from target. An old target such as es2017, or an explicit lib list written years ago, hides newer built-ins like Array.prototype.at, Object.hasOwn…</description>
+    </item>
+    <item>
+      <title>TypeScript: Property &apos;name&apos; has no initializer and is not definitely assigned</title>
+      <link>https://fixmyerror.net/errors/ts2564-property-has-no-initializer.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/ts2564-property-has-no-initializer.html</guid>
+      <category>TypeScript</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>With strictPropertyInitialization, which strict switches on, every class property whose type does not allow undefined must be assigned where it is declared or in the constructor. Assigning it in an init() method, a lifecycle hook or through a decorator does not count, because the compiler only…</description>
+    </item>
+    <item>
+      <title>Warning: annotation &quot;kubernetes.io/ingress.class&quot; is deprecated</title>
+      <link>https://fixmyerror.net/errors/ingress-class-annotation-is-deprecated.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/ingress-class-annotation-is-deprecated.html</guid>
+      <category>Ingress</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The API server attaches this warning to any Ingress that still picks its controller with the old annotation instead of spec.ingressClassName. It carries on working for now, but the field is the supported way and the one newer controllers read first. Be careful when switching: an Ingress with…</description>
+    </item>
     <item>
       <title>(Postgrex.Error) ERROR 42P01 (undefined_table) relation &quot;users&quot; does not exist</title>
       <link>https://fixmyerror.net/errors/postgrex-error-42p01-undefined-table-relation-does-not-exist.html</link>
@@ -1319,294 +1607,6 @@
       <category>Monitoring</category>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
       <description>The scrape got a 200 response but the body starts with an angle bracket, so Prometheus received HTML rather than the text exposition format. That means the path is wrong (the app serves metrics at /actuator/prometheus or /api/metrics, not /metrics), a login page or SSO proxy answered instead of…</description>
-    </item>
-    <item>
-      <title>pytest: ModuleNotFoundError: No module named &apos;myproject&apos;</title>
-      <link>https://fixmyerror.net/errors/pytest-modulenotfounderror-no-module-named-project-package.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/pytest-modulenotfounderror-no-module-named-project-package.html</guid>
-      <category>Testing</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The test file imports your package and Python cannot find it, even though the same import works in the shell. The difference is sys.path: python -m pytest adds the current directory to it, the bare pytest command does not, so the two commands behave differently on the same tree. pytest&apos;s default…</description>
-    </item>
-    <item>
-      <title>Python: re.error: unterminated character set at position 0</title>
-      <link>https://fixmyerror.net/errors/python-re-unterminated-character-set.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/python-re-unterminated-character-set.html</guid>
-      <category>Regex</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>An opening square bracket starts a character class, and the parser never found the matching closing one. Nine times out of ten the pattern was meant to match a literal bracket, as in stripping &quot;[INFO]&quot; from log lines, and the fix is to escape it or to use re.escape() on text that came from a…</description>
-    </item>
-    <item>
-      <title>sbt: java.lang.OutOfMemoryError: Metaspace</title>
-      <link>https://fixmyerror.net/errors/sbt-outofmemoryerror-metaspace.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/sbt-outofmemoryerror-metaspace.html</guid>
-      <category>Scala</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Metaspace holds class definitions, and an sbt server that has been running all day accumulates a fresh set every time you reload the build, run tests in the same JVM or let a plugin create classloaders. It fills up after a number of iterations rather than on any particular command, which is why…</description>
-    </item>
-    <item>
-      <title>Scala: forward reference extends over definition of value total</title>
-      <link>https://fixmyerror.net/errors/scala-forward-reference-extends-over-definition.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/scala-forward-reference-extends-over-definition.html</guid>
-      <category>Scala</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Inside a block, a method body or a script, definitions are evaluated top to bottom and may not be used before the line that defines them. The error names the value whose definition the reference jumped over. It catches people moving code out of a class, where members can reference each other in…</description>
-    </item>
-    <item>
-      <title>Scala: object JavaConverters in package collection is deprecated (since 2.13.0)</title>
-      <link>https://fixmyerror.net/errors/scala-object-javaconverters-is-deprecated.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/scala-object-javaconverters-is-deprecated.html</guid>
-      <category>Scala</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Scala 2.13 rebuilt the collections library and moved the Java interop helpers to scala.jdk.CollectionConverters, which has the same asScala and asJava extension methods. The old import still compiles, with this warning, in 2.13 and Scala 3, but turns into an error under -Xfatal-warnings or…</description>
-    </item>
-    <item>
-      <title>sed: -e expression #1, char 12: unterminated `s&apos; command</title>
-      <link>https://fixmyerror.net/errors/sed-unterminated-s-command.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/sed-unterminated-s-command.html</guid>
-      <category>Regex</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>sed counted the slashes in your s command and found the wrong number. The classic cause is a path or URL in the pattern or replacement, where every / is read as a delimiter; the fix is to pick a delimiter that does not appear in the text. The other cause is argument order on macOS: BSD sed&apos;s -i…</description>
-    </item>
-    <item>
-      <title>Snowflake: Object &apos;ANALYTICS.PUBLIC.ORDERS&apos; does not exist or not authorized.</title>
-      <link>https://fixmyerror.net/errors/snowflake-object-does-not-exist-or-not-authorized.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/snowflake-object-does-not-exist-or-not-authorized.html</guid>
-      <category>BigData</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Snowflake deliberately gives the same message whether the table is missing or your role simply cannot see it, so a privilege gap looks like a typo. Visibility needs USAGE on the database and the schema as well as SELECT on the table, and it is checked against the role active in your session, not…</description>
-    </item>
-    <item>
-      <title>Spark: SparkUpgradeException: You may get a different result</title>
-      <link>https://fixmyerror.net/errors/spark-sparkupgradeexception-different-result-due-to-upgrading.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/spark-sparkupgradeexception-different-result-due-to-upgrading.html</guid>
-      <category>BigData</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Spark 3 switched from the hybrid Julian/Gregorian calendar to the proleptic Gregorian one, so dates before 1582-10-15 and timestamps before 1900 in Parquet or Avro files written by Spark 2 can read back a few days off. Rather than silently guess, Spark refuses the read until you say which calendar…</description>
-    </item>
-    <item>
-      <title>Terraform: Error: Backend configuration changed</title>
-      <link>https://fixmyerror.net/errors/terraform-backend-configuration-changed.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/terraform-backend-configuration-changed.html</guid>
-      <category>Terraform</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The backend block, or the -backend-config values you pass, differ from what is recorded in .terraform/terraform.tfstate from the last init. Terraform will not guess whether you want to move the state to the new location or just point at a different one. Common triggers are renaming the S3 key…</description>
-    </item>
-    <item>
-      <title>Terraform: Error: Provider configuration not present</title>
-      <link>https://fixmyerror.net/errors/terraform-provider-configuration-not-present.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/terraform-provider-configuration-not-present.html</guid>
-      <category>Terraform</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The state still holds resources that were created by a provider block, or a provider alias, that no longer exists in the configuration. It typically follows deleting a module call or an aliased provider in one go: Terraform needs that provider to plan the destroy of the resources it manages, and…</description>
-    </item>
-    <item>
-      <title>Terraform: Error: Saved plan is stale</title>
-      <link>https://fixmyerror.net/errors/terraform-saved-plan-is-stale.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/terraform-saved-plan-is-stale.html</guid>
-      <category>Terraform</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A plan file is a promise about a specific state serial, and the state moved on before the apply ran. Someone else applied in between, a second pipeline ran against the same workspace, or a manual terraform apply happened from a laptop. Terraform refuses on purpose, because applying the old plan…</description>
-    </item>
-    <item>
-      <title>wasm-bindgen: rust Wasm file schema version: 0.2.92, this binary schema version</title>
-      <link>https://fixmyerror.net/errors/wasm-bindgen-schema-version-mismatch.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/wasm-bindgen-schema-version-mismatch.html</guid>
-      <category>WebAssembly</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The wasm-bindgen crate compiled into your .wasm and the wasm-bindgen CLI that post-processes it must be exactly the same version, because the crate embeds a custom section whose layout the CLI reads. The mismatch appears after a cargo update bumps the crate while the globally installed CLI stays…</description>
-    </item>
-    <item>
-      <title>Web3: execution reverted: ERC20: transfer amount exceeds allowance</title>
-      <link>https://fixmyerror.net/errors/web3-erc20-transfer-amount-exceeds-allowance.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/web3-erc20-transfer-amount-exceeds-allowance.html</guid>
-      <category>Web3</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A contract called transferFrom on a token, and the token owner has not approved that contract to spend that much. The approval is per spender: approving a router does not approve the vault the router forwards to, and an approval of exactly the amount is spent after one use. It also goes wrong…</description>
-    </item>
-    <item>
-      <title>Web3: nonce too high. Expected nonce to be 3 but got 27.</title>
-      <link>https://fixmyerror.net/errors/web3-nonce-too-high.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/web3-nonce-too-high.html</guid>
-      <category>Web3</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The node keeps a nonce per account that must increase by exactly one, and the transaction skipped ahead. Almost always the chain was reset while the wallet was not: a local Hardhat or Anvil node restarted at nonce 0, but MetaMask still remembers the 27 transactions it sent to the old instance. The…</description>
-    </item>
-    <item>
-      <title>WebAssembly: RangeError: WebAssembly.Memory(): could not allocate memory</title>
-      <link>https://fixmyerror.net/errors/wasm-memory-could-not-allocate-memory.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/wasm-memory-could-not-allocate-memory.html</guid>
-      <category>WebAssembly</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The module asked for a linear memory the engine could not reserve. On desktop that normally means an initial size in the gigabytes; on iOS Safari and low-end Android it can happen at a few hundred megabytes, because the browser caps each tab and a shared memory for threads has to be reserved up…</description>
-    </item>
-    <item>
-      <title>WebAssembly: WebAssembly.instantiate(): Argument 0 must be a buffer source</title>
-      <link>https://fixmyerror.net/errors/wasm-instantiate-argument-0-must-be-a-buffer-source.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/wasm-instantiate-argument-0-must-be-a-buffer-source.html</guid>
-      <category>WebAssembly</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>WebAssembly.instantiate() takes either raw bytes (an ArrayBuffer or typed array) or a compiled Module. What arrived was something else, almost always the Response object from fetch() or the promise it returned, because the code forgot to await response.arrayBuffer(). It works in a colleague&apos;s…</description>
-    </item>
-    <item>
-      <title>Apache: AH00161: server reached MaxRequestWorkers setting, consider raising</title>
-      <link>https://fixmyerror.net/errors/apache-ah00161-server-reached-maxrequestworkers.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/apache-ah00161-server-reached-maxrequestworkers.html</guid>
-      <category>WebServer</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Every Apache worker is busy, so new connections wait in the listen queue and the site slows down or hangs. Raising the limit treats the symptom; the real question is what is holding the workers. Under the prefork MPM with mod_php, each request ties up a whole process for as long as a slow PHP…</description>
-    </item>
-    <item>
-      <title>API Gateway: {&quot;message&quot;: &quot;Endpoint request timed out&quot;}</title>
-      <link>https://fixmyerror.net/errors/api-gateway-endpoint-request-timed-out.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/api-gateway-endpoint-request-timed-out.html</guid>
-      <category>Serverless</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>API Gateway stopped waiting for the integration, which for REST APIs happens at 29 seconds by default whatever the Lambda function&apos;s own timeout says. A function set to five minutes keeps running and finishes successfully in CloudWatch, but its answer is thrown away and the client gets a 504. HTTP…</description>
-    </item>
-    <item>
-      <title>Auth.js: UntrustedHost: Host must be trusted. URL was: http://localhost:3000</title>
-      <link>https://fixmyerror.net/errors/authjs-untrustedhost-host-must-be-trusted.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/authjs-untrustedhost-host-must-be-trusted.html</guid>
-      <category>Auth</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Auth.js (NextAuth v5) will not build callback URLs from a Host header it has not been told to trust, which protects against host header injection. On Vercel and under next dev it trusts the host automatically, so the error first appears with next start, in Docker or behind your own reverse proxy…</description>
-    </item>
-    <item>
-      <title>AWS Lambda: Response payload size exceeded maximum allowed payload size</title>
-      <link>https://fixmyerror.net/errors/lambda-response-payload-size-exceeded.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/lambda-response-payload-size-exceeded.html</guid>
-      <category>Serverless</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Synchronous invocations have a fixed 6 MB limit on the response (and on the request), and it cannot be raised. Your code ran to completion: the error is raised after the handler returns, which is why the function logs look clean. Behind API Gateway the practical limit is lower still, because…</description>
-    </item>
-    <item>
-      <title>AWS Lambda: Runtime.InvalidEntrypoint (exec format error)</title>
-      <link>https://fixmyerror.net/errors/lambda-runtime-invalidentrypoint-exec-format-error.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/lambda-runtime-invalidentrypoint-exec-format-error.html</guid>
-      <category>Serverless</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Lambda could not start the container image&apos;s entrypoint at all. When the detail says exec format error, the image was built for a different CPU from the function: an image built on an Apple silicon Mac is arm64, and a function created with the default x86_64 architecture cannot run it. The same…</description>
-    </item>
-    <item>
-      <title>Composer detected issues in your platform: Your Composer dependencies require</title>
-      <link>https://fixmyerror.net/errors/composer-detected-issues-in-your-platform.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/composer-detected-issues-in-your-platform.html</guid>
-      <category>PHP</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Since Composer 2, vendor/composer/platform_check.php runs on every request and stops the app if the PHP running it is older than the locked packages need. The trap is two PHP binaries: composer install ran under CLI PHP 8.3 (in CI or on your laptop) while the web server runs PHP-FPM 8.1, so php -v…</description>
-    </item>
-    <item>
-      <title>Dart: type &apos;List&lt;dynamic&gt;&apos; is not a subtype of type &apos;List&lt;String&gt;&apos;</title>
-      <link>https://fixmyerror.net/errors/dart-list-dynamic-is-not-a-subtype-of-list-string.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/dart-list-dynamic-is-not-a-subtype-of-list-string.html</guid>
-      <category>Dart</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>jsonDecode always returns plain List and Map objects, whatever the JSON holds, and Dart will not reinterpret a List as a List just because every element happens to be a string. The failure comes from an implicit cast, such as assigning json[&apos;tags&apos;] to a List field, so it compiles cleanly and only…</description>
-    </item>
-    <item>
-      <title>Flutter: Binding has not yet been initialized.</title>
-      <link>https://fixmyerror.net/errors/flutter-binding-has-not-yet-been-initialized.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/flutter-binding-has-not-yet-been-initialized.html</guid>
-      <category>Dart</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Something used a platform channel (Firebase.initializeApp, SharedPreferences, path_provider, a SystemChrome call) before runApp, and runApp is what normally creates the binding those channels depend on. Making main() async and awaiting setup work first is exactly what triggers it. The fix is one…</description>
-    </item>
-    <item>
-      <title>Flutter: Unable to load asset: &quot;assets/images/logo.png&quot;</title>
-      <link>https://fixmyerror.net/errors/flutter-unable-to-load-asset.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/flutter-unable-to-load-asset.html</guid>
-      <category>Dart</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The file is on disk but not in the app bundle, because Flutter only packages what pubspec.yaml lists under flutter: assets:. Usual causes: YAML indentation (assets: must sit two spaces under flutter:, not at the top level), a folder listed without its trailing slash, or expecting a folder entry to…</description>
-    </item>
-    <item>
-      <title>Keycloak: Invalid token issuer. Expected &apos;http://keycloak:8080/realms/myrealm&apos;</title>
-      <link>https://fixmyerror.net/errors/keycloak-invalid-token-issuer-expected.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/keycloak-invalid-token-issuer-expected.html</guid>
-      <category>Auth</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The token&apos;s iss claim comes from whichever hostname the client used to reach Keycloak, and something later checked it against a different one. The classic case is Docker Compose: the browser logs in through http://localhost:8080, the backend validates against http://keycloak:8080, and the two…</description>
-    </item>
-    <item>
-      <title>Laravel: Vite manifest not found at: /var/www/public/build/manifest.json</title>
-      <link>https://fixmyerror.net/errors/laravel-vite-manifest-not-found.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/laravel-vite-manifest-not-found.html</guid>
-      <category>PHP</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The @vite directive reads public/build/manifest.json to find the hashed asset filenames, and that file only exists after npm run build. So this is not really a PHP problem. Either the front-end build never ran in this environment (a deploy that only runs composer install, or a Docker image with no…</description>
-    </item>
-    <item>
-      <title>macOS: zsh: bad CPU type in executable</title>
-      <link>https://fixmyerror.net/errors/macos-zsh-bad-cpu-type-in-executable.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/macos-zsh-bad-cpu-type-in-executable.html</guid>
-      <category>Apple</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The binary contains only Intel x86_64 code, and this Mac has an Apple silicon chip without Rosetta 2 installed. macOS offers to install Rosetta when you open an Intel app from the Finder, but a binary started from the terminal, a script or a CI runner just fails with this. It also catches old…</description>
-    </item>
-    <item>
-      <title>Microsoft Entra ID: AADSTS9002326: Cross-origin token redemption is permitted</title>
-      <link>https://fixmyerror.net/errors/entra-aadsts9002326-cross-origin-token-redemption.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/entra-aadsts9002326-cross-origin-token-redemption.html</guid>
-      <category>Auth</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The browser swapped the authorisation code for tokens itself, with a fetch that carries an Origin header, but the redirect URI is registered under the Web platform, which Entra treats as a server-side confidential client. MSAL.js 2 and later always does this from the browser using PKCE, so the URI…</description>
-    </item>
-    <item>
-      <title>nginx: [emerg] &quot;proxy_cache&quot; zone &quot;my_cache&quot; is unknown</title>
-      <link>https://fixmyerror.net/errors/nginx-proxy-cache-zone-is-unknown.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/nginx-proxy-cache-zone-is-unknown.html</guid>
-      <category>Caching</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>proxy_cache refers to a shared memory zone that only exists once a proxy_cache_path line declares it with keys_zone=, and nginx found no zone with that name. Usually the server block was copied from another machine without the proxy_cache_path line that lived in that machine&apos;s nginx.conf, or the…</description>
-    </item>
-    <item>
-      <title>nginx: [emerg] cannot load certificate &quot;/etc/ssl/my.crt&quot;: BIO_new_file() failed</title>
-      <link>https://fixmyerror.net/errors/nginx-cannot-load-certificate-bio-new-file-failed.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/nginx-cannot-load-certificate-bio-new-file-failed.html</guid>
-      <category>WebServer</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>nginx could not open the certificate file at all, before reading a byte of it, so this is about the file and not the certificate. The end of the message tells you which. No such file or directory usually means a Let&apos;s Encrypt path for a certificate that was never issued, or a symlink in live/…</description>
-    </item>
-    <item>
-      <title>nginx: rewrite or internal redirection cycle while internally redirecting to</title>
-      <link>https://fixmyerror.net/errors/nginx-rewrite-or-internal-redirection-cycle.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/nginx-rewrite-or-internal-redirection-cycle.html</guid>
-      <category>WebServer</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Logged alongside a 500 when a try_files fallback or a rewrite sends nginx back into a location that falls back again, until it gives up after ten internal redirects. In a single-page app the usual cause is try_files $uri $uri/ /index.html where index.html is not actually in root: the root path is…</description>
-    </item>
-    <item>
-      <title>PHP: Fatal error: Uncaught Error: Call to undefined function mysqli_connect()</title>
-      <link>https://fixmyerror.net/errors/php-call-to-undefined-function-mysqli-connect.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/php-call-to-undefined-function-mysqli-connect.html</guid>
-      <category>PHP</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>PHP cannot find the function because the mysqli extension is not loaded in the PHP that ran the script. MySQL itself is not involved yet. Distributions ship extensions as separate packages (php8.3-mysql on Debian and Ubuntu, php-mysqlnd on RHEL), and the CLI and PHP-FPM read different php.ini…</description>
-    </item>
-    <item>
-      <title>Postfix: connect to mx1.example.net[203.0.113.25]:25: Connection timed out</title>
-      <link>https://fixmyerror.net/errors/postfix-connect-to-port-25-connection-timed-out.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/postfix-connect-to-port-25-connection-timed-out.html</guid>
-      <category>Email</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Your server never got a TCP connection to the recipient&apos;s mail server on port 25, so the message sits deferred in the queue. If it happens for every destination, the remote side is almost never at fault: most cloud providers block outbound port 25 by default (Google Cloud, Azure, AWS and many VPS…</description>
-    </item>
-    <item>
-      <title>Postfix: SASL authentication failure: No worthy mechs found</title>
-      <link>https://fixmyerror.net/errors/postfix-sasl-authentication-failure-no-worthy-mechs-found.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/postfix-sasl-authentication-failure-no-worthy-mechs-found.html</guid>
-      <category>Email</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Postfix tried to log in to the relay and Cyrus SASL could not find a mechanism the relay accepts. The username and password are not the problem. Either the plugin package is missing (libsasl2-modules on Debian and Ubuntu, cyrus-sasl-plain on RHEL), so PLAIN and LOGIN do not exist at all, or the…</description>
-    </item>
-    <item>
-      <title>PowerShell: WARNING: Unable to resolve package source</title>
-      <link>https://fixmyerror.net/errors/powershell-unable-to-resolve-package-source-psgallery.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/powershell-unable-to-resolve-package-source-psgallery.html</guid>
-      <category>Windows</category>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Windows PowerShell 5.1 runs on .NET Framework, which on older or unpatched systems still offers only TLS 1.0 and 1.1 by default, and the PowerShell Gallery has required TLS 1.2 since 2020. The handshake fails, so Install-Module reports the gallery as unreachable even though a browser on the same…</description>
     </item>
   </channel>
 </rss>
