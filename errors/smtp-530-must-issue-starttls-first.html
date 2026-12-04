@@ -34,7 +34,7 @@
     <link rel="alternate" type="application/rss+xml" title="FixMyError.net: Recently Added Errors" href="../feed.xml">
     <meta name="theme-color" content="#0d1117">
     <link rel="stylesheet" href="../assets/site.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SMTP: 530 5.7.0 Must issue a STARTTLS command first","name":"SMTP: 530 5.7.0 Must issue a STARTTLS command first","description":"The server requires an encrypted session before it will accept AUTH or MAIL FROM, and the client went straight in over plain text. Usually the client is…","url":"https://fixmyerror.net/errors/smtp-530-must-issue-starttls-first.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/smtp-530-must-issue-starttls-first.html"},"inLanguage":"en-GB","articleSection":"Email","proficiencyLevel":"Expert","datePublished":"2026-10-15","dateModified":"2026-11-28","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://www.rfc-editor.org/rfc/rfc3207","https://www.rfc-editor.org/rfc/rfc8314"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SMTP: 530 5.7.0 Must issue a STARTTLS command first","name":"SMTP: 530 5.7.0 Must issue a STARTTLS command first","description":"The server requires an encrypted session before it will accept AUTH or MAIL FROM, and the client went straight in over plain text. Usually the client is…","url":"https://fixmyerror.net/errors/smtp-530-must-issue-starttls-first.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/smtp-530-must-issue-starttls-first.html"},"inLanguage":"en-GB","articleSection":"Email","proficiencyLevel":"Expert","datePublished":"2026-10-15","dateModified":"2026-12-04","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://www.rfc-editor.org/rfc/rfc3207","https://www.rfc-editor.org/rfc/rfc8314"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fixmyerror.net/"},{"@type":"ListItem","position":2,"name":"Email errors","item":"https://fixmyerror.net/categories/email.html"},{"@type":"ListItem","position":3,"name":"SMTP: 530 5.7.0 Must issue a STARTTLS command first","item":"https://fixmyerror.net/errors/smtp-530-must-issue-starttls-first.html"}]}</script>
 </head>
 <body>
@@ -125,13 +125,13 @@ sudo systemctl reload postfix</code></pre>
                 <li><a href="../errors/dkim-signature-invalid.html">DKIM: Signature verification failed<span class="sub">The DKIM signature on the email does not match. The DNS public key record may be wrong, or…</span></a></li>
                 <li><a href="../errors/dmarc-fail-policy-reject.html">DMARC: dmarc=fail (p=reject) in Authentication-Results<span class="sub">SPF or DKIM passed on its own but neither aligned with the domain in the From header, and…</span></a></li>
                 <li><a href="../errors/postfix-450-sender-address-rejected-domain-not-found.html">Postfix: 450 4.1.8 Sender address rejected: Domain not found<span class="sub">The receiving Postfix has reject_unknown_sender_domain enabled and could not find an A or MX…</span></a></li>
+                <li><a href="../errors/postfix-connect-to-ipv6-network-is-unreachable.html">Postfix: connect to mx.example.com[2001:db8::25]:25: Network is unreachable<span class="sub">Postfix looked up the recipient&#039;s MX, got an IPv6 address, and tried it from a server with no…</span></a></li>
                 <li><a href="../errors/postfix-connect-to-port-25-connection-timed-out.html">Postfix: connect to mx1.example.net[203.0.113.25]:25: Connection timed out<span class="sub">Your server never got a TCP connection to the recipient&#039;s mail server on port 25, so the…</span></a></li>
                 <li><a href="../errors/postfix-mail-for-domain-loops-back-to-myself.html">Postfix: mail for example.com loops back to myself<span class="sub">Postfix looked up where to deliver mail for the domain, found that the answer is this very…</span></a></li>
                 <li><a href="../errors/postfix-sasl-authentication-failure-no-worthy-mechs-found.html">Postfix: SASL authentication failure: No worthy mechs found<span class="sub">Postfix tried to log in to the relay and Cyrus SASL could not find a mechanism the relay…</span></a></li>
                 <li><a href="../errors/gmail-421-4-7-28-unusual-rate-unsolicited-mail.html">SMTP: 421 4.7.28 Our system has detected an unusual rate of unsolicited mail<span class="sub">Gmail is temporarily deferring mail from your IP or domain because recent volume looks like…</span></a></li>
-                <li><a href="../errors/smtp-421-too-many-connections.html">SMTP: 421 Too many connections<span class="sub">The mail server is rate limiting connections. Too many simultaneous connections from the same…</span></a></li>
             </ul>
-            <p style="margin-top:14px"><a href="../categories/email.html">See all 23 Email errors →</a></p>
+            <p style="margin-top:14px"><a href="../categories/email.html">See all 26 Email errors →</a></p>
         </section>
 
             <section class="block">
@@ -146,9 +146,9 @@ sudo systemctl reload postfix</code></pre>
                     <li><a href="../categories/kubernetes.html"><span class="card-title">Kubernetes <span class="card-count">34</span></span><span class="card-desc">CrashLoopBackOff, ImagePullBackOff, OOMKilled, RBAC, scheduling and storage.</span></a></li>
                     <li><a href="../categories/docker.html"><span class="card-title">Docker <span class="card-count">27</span></span><span class="card-desc">Daemon connectivity, disk space, image pulls, ports and architecture mismatches.</span></a></li>
                     <li><a href="../categories/api.html"><span class="card-title">API <span class="card-count">26</span></span><span class="card-desc">Auth headers, payload limits, versioning, idempotency and webhook signatures.</span></a></li>
-                    <li><a href="../categories/dns.html"><span class="card-title">DNS <span class="card-count">26</span></span><span class="card-desc">NXDOMAIN, SERVFAIL, timeouts, propagation and delegation problems.</span></a></li>
-                    <li><a href="../categories/git.html"><span class="card-title">Git <span class="card-count">26</span></span><span class="card-desc">Merge conflicts, rejected pushes, detached HEAD, LFS and repository corruption.</span></a></li>
-                    <li><a href="../categories/ingress.html"><span class="card-title">Ingress <span class="card-count">26</span></span><span class="card-desc">404 default backend, missing TLS secrets, IngressClass and path matching.</span></a></li>
+                    <li><a href="../categories/bigdata.html"><span class="card-title">BigData <span class="card-count">26</span></span><span class="card-desc">Spark, Kafka, Airflow, Snowflake, Flink and Databricks failures.</span></a></li>
+                    <li><a href="../categories/c-plus-plus.html"><span class="card-title">C++ <span class="card-count">26</span></span><span class="card-desc">Segfaults, linker errors, memory corruption and template deduction failures.</span></a></li>
+                    <li><a href="../categories/caching.html"><span class="card-title">Caching <span class="card-count">26</span></span><span class="card-desc">Cache stampedes, stale content, Varnish and CloudFront failures.</span></a></li>
                 </ul>
             </section>
 
@@ -196,7 +196,7 @@ sudo systemctl reload postfix</code></pre>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>FixMyError.net has 1479 documented errors across 57 categories. Last updated 28 November 2026.</p>
+                <p>FixMyError.net has 1515 documented errors across 57 categories. Last updated 4 December 2026.</p>
                 <p>Commands and configuration shown here are starting points, not guarantees. Always understand a command before running it in production.</p>
             </div>
         </div>

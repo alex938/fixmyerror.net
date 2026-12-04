@@ -34,7 +34,7 @@
     <link rel="alternate" type="application/rss+xml" title="FixMyError.net: Recently Added Errors" href="../feed.xml">
     <meta name="theme-color" content="#0d1117">
     <link rel="stylesheet" href="../assets/site.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"nginx: [emerg] a duplicate default server for 0.0.0.0:443","name":"nginx: [emerg] a duplicate default server for 0.0.0.0:443","description":"Only one server block per listening address may carry default_server, and nginx refuses to start rather than choose. It nearly always follows a second site…","url":"https://fixmyerror.net/errors/nginx-duplicate-default-server.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/nginx-duplicate-default-server.html"},"inLanguage":"en-GB","articleSection":"WebServer","proficiencyLevel":"Expert","datePublished":"2026-09-26","dateModified":"2026-11-28","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://nginx.org/en/docs/http/ngx_http_core_module.html#listen","https://nginx.org/en/docs/http/request_processing.html"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"nginx: [emerg] a duplicate default server for 0.0.0.0:443","name":"nginx: [emerg] a duplicate default server for 0.0.0.0:443","description":"Only one server block per listening address may carry default_server, and nginx refuses to start rather than choose. It nearly always follows a second site…","url":"https://fixmyerror.net/errors/nginx-duplicate-default-server.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://fixmyerror.net/errors/nginx-duplicate-default-server.html"},"inLanguage":"en-GB","articleSection":"WebServer","proficiencyLevel":"Expert","datePublished":"2026-09-26","dateModified":"2026-12-04","image":"https://fixmyerror.net/og-image.png","author":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/"},"publisher":{"@type":"Organization","name":"FixMyError.net","url":"https://fixmyerror.net/","logo":{"@type":"ImageObject","url":"https://fixmyerror.net/og-image.png"}},"citation":["https://nginx.org/en/docs/http/ngx_http_core_module.html#listen","https://nginx.org/en/docs/http/request_processing.html"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fixmyerror.net/"},{"@type":"ListItem","position":2,"name":"WebServer errors","item":"https://fixmyerror.net/categories/webserver.html"},{"@type":"ListItem","position":3,"name":"nginx: [emerg] a duplicate default server for 0.0.0.0:443","item":"https://fixmyerror.net/errors/nginx-duplicate-default-server.html"}]}</script>
 </head>
 <body>
@@ -128,6 +128,7 @@ sudo systemctl reload nginx
         <section class="block">
             <h2>Related WebServer errors</h2>
             <ul class="link-list">
+                <li><a href="../errors/apache-threaded-mpm-php-module-not-threadsafe.html">Apache is running a threaded MPM, but your PHP Module is not compiled<span class="sub">mod_php can only run inside the prefork MPM, because PHP and many of its extensions are not…</span></a></li>
                 <li><a href="../errors/apache-htaccess-not-allowed.html">Apache: .htaccess: Option Indexes not allowed<span class="sub">Directory listing (Options Indexes) is disabled in main config but requested in .htaccess.</span></a></li>
                 <li><a href="../errors/apache-ah00072-make-sock-could-not-bind-to-address.html">Apache: AH00072: make_sock: could not bind to address [::]:80<span class="sub">Apache could not open its listening socket, and the text just before AH00072 says why…</span></a></li>
                 <li><a href="../errors/apache-ah00161-server-reached-maxrequestworkers.html">Apache: AH00161: server reached MaxRequestWorkers setting, consider raising<span class="sub">Every Apache worker is busy, so new connections wait in the listen queue and the site slows…</span></a></li>
@@ -135,9 +136,8 @@ sudo systemctl reload nginx
                 <li><a href="../errors/apache-ah01071-primary-script-unknown.html">Apache: AH01071: Got error &#039;Primary script unknown&#039;<span class="sub">The message is PHP-FPM&#039;s, relayed by Apache: the script path Apache sent over FastCGI does…</span></a></li>
                 <li><a href="../errors/apache-ah01630-client-denied-by-server-configuration.html">Apache: AH01630: client denied by server configuration<span class="sub">mod_authz_core decided the request was not allowed for that directory, so it never reached…</span></a></li>
                 <li><a href="../errors/apache-invalid-command-order.html">Apache: Invalid command &#039;Order&#039;, perhaps misspelled or defined by a module<span class="sub">Order, Allow and Deny moved into mod_access_compat in 2.4, so configuration written for 2.2…</span></a></li>
-                <li><a href="../errors/apache-mod-rewrite-not-working.html">Apache: mod_rewrite not enabled<span class="sub">URL rewriting rules in .htaccess are not working because the mod_rewrite module is not loaded…</span></a></li>
             </ul>
-            <p style="margin-top:14px"><a href="../categories/webserver.html">See all 23 WebServer errors →</a></p>
+            <p style="margin-top:14px"><a href="../categories/webserver.html">See all 26 WebServer errors →</a></p>
         </section>
 
             <section class="block">
@@ -152,9 +152,9 @@ sudo systemctl reload nginx
                     <li><a href="../categories/kubernetes.html"><span class="card-title">Kubernetes <span class="card-count">34</span></span><span class="card-desc">CrashLoopBackOff, ImagePullBackOff, OOMKilled, RBAC, scheduling and storage.</span></a></li>
                     <li><a href="../categories/docker.html"><span class="card-title">Docker <span class="card-count">27</span></span><span class="card-desc">Daemon connectivity, disk space, image pulls, ports and architecture mismatches.</span></a></li>
                     <li><a href="../categories/api.html"><span class="card-title">API <span class="card-count">26</span></span><span class="card-desc">Auth headers, payload limits, versioning, idempotency and webhook signatures.</span></a></li>
-                    <li><a href="../categories/dns.html"><span class="card-title">DNS <span class="card-count">26</span></span><span class="card-desc">NXDOMAIN, SERVFAIL, timeouts, propagation and delegation problems.</span></a></li>
-                    <li><a href="../categories/git.html"><span class="card-title">Git <span class="card-count">26</span></span><span class="card-desc">Merge conflicts, rejected pushes, detached HEAD, LFS and repository corruption.</span></a></li>
-                    <li><a href="../categories/ingress.html"><span class="card-title">Ingress <span class="card-count">26</span></span><span class="card-desc">404 default backend, missing TLS secrets, IngressClass and path matching.</span></a></li>
+                    <li><a href="../categories/bigdata.html"><span class="card-title">BigData <span class="card-count">26</span></span><span class="card-desc">Spark, Kafka, Airflow, Snowflake, Flink and Databricks failures.</span></a></li>
+                    <li><a href="../categories/c-plus-plus.html"><span class="card-title">C++ <span class="card-count">26</span></span><span class="card-desc">Segfaults, linker errors, memory corruption and template deduction failures.</span></a></li>
+                    <li><a href="../categories/caching.html"><span class="card-title">Caching <span class="card-count">26</span></span><span class="card-desc">Cache stampedes, stale content, Varnish and CloudFront failures.</span></a></li>
                 </ul>
             </section>
 
@@ -202,7 +202,7 @@ sudo systemctl reload nginx
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>FixMyError.net has 1479 documented errors across 57 categories. Last updated 28 November 2026.</p>
+                <p>FixMyError.net has 1515 documented errors across 57 categories. Last updated 4 December 2026.</p>
                 <p>Commands and configuration shown here are starting points, not guarantees. Always understand a command before running it in production.</p>
             </div>
         </div>

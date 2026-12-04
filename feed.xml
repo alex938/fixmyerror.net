@@ -6,8 +6,296 @@
     <atom:link href="https://fixmyerror.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Newly added developer and infrastructure error fixes on FixMyError.net.</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Android: One of RECEIVER_EXPORTED or RECEIVER_NOT_EXPORTED should be specified</title>
+      <link>https://fixmyerror.net/errors/android-14-receiver-exported-not-specified.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/android-14-receiver-exported-not-specified.html</guid>
+      <category>Mobile</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Apps targeting Android 14 (API 34) must state whether a receiver registered at runtime with registerReceiver() can hear broadcasts from other apps. Leaving the flag out throws a SecurityException, but only for receivers listening to non-system broadcasts, which is why one registerReceiver call…</description>
+    </item>
+    <item>
+      <title>Android: Targeting S+ (version 31 and above) requires that one of FLAG_IMMUTABLE</title>
+      <link>https://fixmyerror.net/errors/android-pendingintent-flag-immutable-required.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/android-pendingintent-flag-immutable-required.html</guid>
+      <category>Mobile</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>From Android 12 every PendingIntent has to say whether another app may modify it, and creating one without FLAG_IMMUTABLE or FLAG_MUTABLE throws once targetSdk reaches 31. Very often the call is inside a library rather than your code: an old WorkManager, Firebase Messaging or media notification…</description>
+    </item>
+    <item>
+      <title>Angular: NG8001: &apos;app-user-card&apos; is not a known element</title>
+      <link>https://fixmyerror.net/errors/angular-ng8001-is-not-a-known-element.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/angular-ng8001-is-not-a-known-element.html</guid>
+      <category>Frontend</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The template uses a tag that Angular cannot match to any component in scope for that template. With standalone components, which new projects have used by default since Angular 17, the scope is the component&apos;s own imports array, so a child that works perfectly elsewhere still has to be imported…</description>
+    </item>
+    <item>
+      <title>Apache is running a threaded MPM, but your PHP Module is not compiled</title>
+      <link>https://fixmyerror.net/errors/apache-threaded-mpm-php-module-not-threadsafe.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/apache-threaded-mpm-php-module-not-threadsafe.html</guid>
+      <category>WebServer</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>mod_php can only run inside the prefork MPM, because PHP and many of its extensions are not safe to share between threads. Distributions now enable mpm_event by default, so installing libapache2-mod-php onto a server that already has event switched on leaves Apache refusing to start. Rather than…</description>
+    </item>
+    <item>
+      <title>AWS Lambda: CodeStorageExceededException: Code storage limit exceeded.</title>
+      <link>https://fixmyerror.net/errors/lambda-codestorageexceededexception.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/lambda-codestorageexceededexception.html</guid>
+      <category>Serverless</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Each AWS account has a regional quota for stored Lambda code, 75 GB by default, and every published version keeps its own copy of the deployment package indefinitely. Pipelines that publish a version on every deploy, through SAM AutoPublishAlias, the Serverless Framework or CDK, fill it slowly…</description>
+    </item>
+    <item>
+      <title>C++: error: jump to case label</title>
+      <link>https://fixmyerror.net/errors/cpp-jump-to-case-label.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/cpp-jump-to-case-label.html</guid>
+      <category>C++</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A variable with an initialiser is declared directly inside one case of a switch, and its scope carries on into the cases below. Jumping to a later label would skip that initialisation while the name is still in scope, which C++ forbids, so GCC reports the label and adds a note saying which…</description>
+    </item>
+    <item>
+      <title>Caddy: adapting config using caddyfile: ambiguous site definition: example.com</title>
+      <link>https://fixmyerror.net/errors/caddy-ambiguous-site-definition.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/caddy-ambiguous-site-definition.html</guid>
+      <category>WebServer</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Two site blocks in the Caddyfile claim the same address, so Caddy cannot tell which one should answer. It usually arrives through import: a snippet or a file pulled in by a glob defines a host the main Caddyfile already has, or a name appears both on its own and inside a comma separated address…</description>
+    </item>
+    <item>
+      <title>clang: fatal error: &apos;iostream&apos; file not found</title>
+      <link>https://fixmyerror.net/errors/clang-fatal-error-iostream-file-not-found.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/clang-fatal-error-iostream-file-not-found.html</guid>
+      <category>C++</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On Linux, clang does not bring its own C++ standard library; it borrows libstdc++ from a GCC installation, and it picks the newest GCC version it can find. If gcc-14 is only partly installed, with the runtime but not libstdc++-14-dev, clang chooses it and finds no headers, while g++ on the same…</description>
+    </item>
+    <item>
+      <title>CloudFront: 403 ERROR The request could not be satisfied. Bad request.</title>
+      <link>https://fixmyerror.net/errors/cloudfront-403-bad-request-alternate-domain.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/cloudfront-403-bad-request-alternate-domain.html</guid>
+      <category>Caching</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CloudFront received a request for a hostname that no distribution claims, so it refused before your cache or origin was involved. DNS points the name at CloudFront, but the name is missing from the distribution&apos;s alternate domain names, or the attached certificate does not cover it. Adding only…</description>
+    </item>
+    <item>
+      <title>CMake Error: No CMAKE_CXX_COMPILER could be found.</title>
+      <link>https://fixmyerror.net/errors/cmake-no-cmake-cxx-compiler-could-be-found.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/cmake-no-cmake-cxx-compiler-could-be-found.html</guid>
+      <category>C++</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CMake could not find a working C++ compiler when it reached project(), either because none is installed or because the one named in CXX or CMAKE_CXX_COMPILER does not exist. The trap is that CMake caches the result in the build directory, so installing a compiler afterwards changes nothing until…</description>
+    </item>
+    <item>
+      <title>error: look-around, including look-ahead and look-behind, is not supported</title>
+      <link>https://fixmyerror.net/errors/rust-regex-look-around-not-supported.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/rust-regex-look-around-not-supported.html</guid>
+      <category>Regex</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rust&apos;s regex crate guarantees matching in linear time, and look-around cannot be implemented within that guarantee, so the pattern is rejected when it is compiled rather than allowed to run slowly. Patterns copied from JavaScript, Python or PCRE hit it, and so do backreferences. ripgrep uses the…</description>
+    </item>
+    <item>
+      <title>Failed to resolve module specifier &quot;react&quot;. Relative references must start with</title>
+      <link>https://fixmyerror.net/errors/browser-failed-to-resolve-module-specifier.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/browser-failed-to-resolve-module-specifier.html</guid>
+      <category>Frontend</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The browser loaded a native ES module containing a bare import such as import React from &apos;react&apos;, and browsers do not search node_modules the way Node and bundlers do. It appears when source files are served directly instead of through Vite or webpack, or when a build leaves a dependency marked as…</description>
+    </item>
+    <item>
+      <title>Fastly: Error 503 first byte timeout</title>
+      <link>https://fixmyerror.net/errors/fastly-error-503-first-byte-timeout.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/fastly-error-503-first-byte-timeout.html</guid>
+      <category>Caching</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Fastly connected to your origin and sent the request, but the origin did not begin its response within the backend&apos;s first byte timeout, 15 seconds by default. The origin is usually up and simply slow for that URL: an uncached report, a cold start, or a query waiting on a lock. Raising the timeout…</description>
+    </item>
+    <item>
+      <title>grep: warning: stray \ before -</title>
+      <link>https://fixmyerror.net/errors/grep-warning-stray-backslash.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/grep-warning-stray-backslash.html</guid>
+      <category>Regex</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GNU grep 3.8 began warning about backslashes that mean nothing in the regex dialect being used, such as \- or \: in a basic or extended pattern. They were always silently ignored, so scripts that have run for years start printing warnings on every call after a distribution upgrade. What matches…</description>
+    </item>
+    <item>
+      <title>Lambda: The operation cannot be performed at this time. An update is in progress</title>
+      <link>https://fixmyerror.net/errors/lambda-update-is-in-progress-for-resource.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/lambda-update-is-in-progress-for-resource.html</guid>
+      <category>Serverless</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Updating a Lambda function is asynchronous. After update-function-code or update-function-configuration returns, the function sits in LastUpdateStatus InProgress for a few seconds while Lambda prepares it, and a second update in that window is refused with ResourceConflictException. Deploy scripts…</description>
+    </item>
+    <item>
+      <title>nginx: [emerg] &quot;server&quot; directive is not allowed here</title>
+      <link>https://fixmyerror.net/errors/nginx-server-directive-is-not-allowed-here.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/nginx-server-directive-is-not-allowed-here.html</guid>
+      <category>WebServer</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Each nginx directive is only valid in certain contexts, and a server block has to sit inside http or stream. The file named in the error is usually fine on its own; it was included from the wrong place, such as an include of conf.d or sites-enabled written outside the http block of nginx.conf, or…</description>
+    </item>
+    <item>
+      <title>PHP: preg_match(): Compilation failed: invalid range in character class</title>
+      <link>https://fixmyerror.net/errors/php-preg-compilation-failed-invalid-range-in-character-class.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/php-preg-compilation-failed-invalid-range-in-character-class.html</guid>
+      <category>Regex</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PHP 7.3 moved from PCRE to PCRE2, which reads hyphens inside a character class more strictly. A class like [\w-.] used to treat the hyphen as a literal because \w cannot start a range; PCRE2 rejects it, so patterns that ran for years fail after an upgrade. The offset in the full message points at…</description>
+    </item>
+    <item>
+      <title>Postfix: connect to mx.example.com[2001:db8::25]:25: Network is unreachable</title>
+      <link>https://fixmyerror.net/errors/postfix-connect-to-ipv6-network-is-unreachable.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/postfix-connect-to-ipv6-network-is-unreachable.html</guid>
+      <category>Email</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Postfix looked up the recipient&apos;s MX, got an IPv6 address, and tried it from a server with no working IPv6 route. Postfix logs the failure and normally moves on to the IPv4 address, so the mail is often delivered anyway and the line is only noise, but when every address fails the message is…</description>
+    </item>
+    <item>
+      <title>PySpark: [PYTHON_VERSION_MISMATCH] Python in worker has different version: 3.10</title>
+      <link>https://fixmyerror.net/errors/pyspark-python-version-mismatch.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/pyspark-python-version-mismatch.html</guid>
+      <category>BigData</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The driver and the executors run separate Python interpreters, and PySpark refuses to pass pickled functions between different minor versions. The driver uses whatever python started your script or notebook; executors use PYSPARK_PYTHON or the cluster&apos;s default. A local virtualenv or a newer…</description>
+    </item>
+    <item>
+      <title>PySpark: org.apache.spark.SparkException: Python worker failed to connect back.</title>
+      <link>https://fixmyerror.net/errors/pyspark-python-worker-failed-to-connect-back.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/pyspark-python-worker-failed-to-connect-back.html</guid>
+      <category>BigData</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Spark starts a Python worker process for each task and waits for it to open a socket back to the JVM; this means the worker never did. On Windows it nearly always means the python Spark launched is not the one you expect, often the Microsoft Store alias that opens the Store instead of running…</description>
+    </item>
+    <item>
+      <title>qemu-img: Could not open &apos;disk.qcow2&apos;: Failed to get shared &quot;write&quot; lock</title>
+      <link>https://fixmyerror.net/errors/qemu-img-failed-to-get-shared-write-lock.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/qemu-img-failed-to-get-shared-write-lock.html</guid>
+      <category>Virtualization</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Since QEMU 2.10 disk images are locked while a VM uses them, so that a second process cannot open the same image and corrupt it. Running qemu-img info, convert or resize against the disk of a running guest is the usual trigger, as is a second VM or a leftover QEMU process still holding the file…</description>
+    </item>
+    <item>
+      <title>Redis: ERR max number of clients reached</title>
+      <link>https://fixmyerror.net/errors/redis-err-max-number-of-clients-reached.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/redis-err-max-number-of-clients-reached.html</guid>
+      <category>Caching</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Redis is holding as many connections as maxclients allows, 10000 by default or fewer if the process&apos;s open file limit is lower, and turns new ones away. The limit is rarely the real problem; a connection leak is, typically an app creating a new client per request instead of sharing one, or a fleet…</description>
+    </item>
+    <item>
+      <title>Ruby: SSL_connect returned=1 errno=0 state=error: certificate verify failed</title>
+      <link>https://fixmyerror.net/errors/ruby-ssl-connect-certificate-verify-failed.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/ruby-ssl-connect-certificate-verify-failed.html</guid>
+      <category>Ruby</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ruby&apos;s OpenSSL could not build a chain from the server&apos;s certificate to a root it trusts. Either the CA bundle Ruby was built against is missing or out of date, common with Rubies compiled by a version manager against an older OpenSSL, or something in between, such as a corporate proxy, is…</description>
+    </item>
+    <item>
+      <title>Rust: error[E0463]: can&apos;t find crate for `core` (wasm32-unknown-unknown)</title>
+      <link>https://fixmyerror.net/errors/rust-e0463-cant-find-crate-for-core-wasm32.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/rust-e0463-cant-find-crate-for-core-wasm32.html</guid>
+      <category>WebAssembly</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The standard library ships precompiled for each target, and rustup only installs it for your host. Building for wasm32-unknown-unknown or wasm32-wasip1 without adding that target leaves the compiler with no core to link against. The common twist is that the target is installed for a different…</description>
+    </item>
+    <item>
+      <title>SMTP: 550 5.7.1 This message is likely suspicious due to the very low reputation</title>
+      <link>https://fixmyerror.net/errors/gmail-550-5-7-1-very-low-reputation-of-sending-domain.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/gmail-550-5-7-1-very-low-reputation-of-sending-domain.html</guid>
+      <category>Email</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gmail rejected the message on the reputation of the sending domain rather than the IP, so moving to another server or email provider will not help. A brand new domain with no history, a sudden jump in volume, or recipients marking your mail as spam all drag it down. Passing SPF, DKIM and DMARC is…</description>
+    </item>
+    <item>
+      <title>SMTP: 550 5.7.708 Service unavailable. Access denied, traffic not accepted</title>
+      <link>https://fixmyerror.net/errors/m365-550-5-7-708-traffic-not-accepted-from-this-ip.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/m365-550-5-7-708-traffic-not-accepted-from-this-ip.html</guid>
+      <category>Email</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This rejection comes from your own Microsoft 365 tenant&apos;s outbound service, not from the recipient&apos;s server. When most of the mail leaving a tenant looks suspicious, Exchange Online stops accepting outbound mail from it altogether, and new or trial tenants that start sending in volume are…</description>
+    </item>
+    <item>
+      <title>Spark: [UNABLE_TO_INFER_SCHEMA] Unable to infer schema for Parquet.</title>
+      <link>https://fixmyerror.net/errors/spark-unable-to-infer-schema-for-parquet.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/spark-unable-to-infer-schema-for-parquet.html</guid>
+      <category>BigData</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Spark needs at least one readable Parquet file to learn the schema, and the path it was given has none. Usually the directory exists but is empty or holds only _SUCCESS and _temporary files, because an upstream job wrote no rows or has not finished yet. Supplying a schema makes the read succeed…</description>
+    </item>
+    <item>
+      <title>Tailwind CSS v4: Cannot apply unknown utility class `bg-primary`</title>
+      <link>https://fixmyerror.net/errors/tailwind-v4-cannot-apply-unknown-utility-class.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/tailwind-v4-cannot-apply-unknown-utility-class.html</guid>
+      <category>Frontend</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In Tailwind v4 each stylesheet is compiled on its own, so a CSS module, a Vue or Svelte block, or a second CSS file that uses @apply cannot see the theme and custom utilities defined in your main stylesheet. The class exists; it just is not visible from that file. It catches people out after an…</description>
+    </item>
+    <item>
+      <title>uninitialized constant ActiveSupport::LoggerThreadSafeLevel::Logger (NameError)</title>
+      <link>https://fixmyerror.net/errors/rails-uninitialized-constant-loggerthreadsafelevel-logger.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/rails-uninitialized-constant-loggerthreadsafelevel-logger.html</guid>
+      <category>Ruby</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rails 6.1 and 7.0 use Ruby&apos;s Logger class without requiring it, and quietly relied on concurrent-ruby to load it first. concurrent-ruby 1.3.5, released in January 2025, dropped that dependency, so an app nobody has touched breaks the first time bundle update or a fresh install picks up the newer…</description>
+    </item>
+    <item>
+      <title>unknown import: `wasi_snapshot_preview1::fd_write` has not been defined</title>
+      <link>https://fixmyerror.net/errors/wasmtime-unknown-import-wasi-snapshot-preview1.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/wasmtime-unknown-import-wasi-snapshot-preview1.html</guid>
+      <category>WebAssembly</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The module was compiled for WASI and expects its host to provide system calls such as fd_write, but your embedding built a Linker with no WASI functions in it. The wasmtime command line wires WASI in automatically, which is why the same file runs from the terminal and fails from your own Python…</description>
+    </item>
+    <item>
+      <title>Vagrant cannot forward the specified ports on this VM, since they would collide</title>
+      <link>https://fixmyerror.net/errors/vagrant-cannot-forward-the-specified-ports.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/vagrant-cannot-forward-the-specified-ports.html</guid>
+      <category>Virtualization</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Before booting, Vagrant checks the host side of every forwarded port and stops if something is already listening there. The usual culprit is another Vagrant VM, from a different project built on the same Vagrantfile template, that is still running or suspended. A local service on the same port…</description>
+    </item>
+    <item>
+      <title>Vercel: The Edge Function &quot;middleware&quot; size is 1.08 MB and your plan size limit</title>
+      <link>https://fixmyerror.net/errors/vercel-edge-function-size-exceeds-plan-limit.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/vercel-edge-function-size-exceeds-plan-limit.html</guid>
+      <category>Serverless</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Middleware and edge routes are bundled with everything they import into one compressed file, and Vercel caps that file by plan, at 1 MB on Hobby at the time of writing. The cause is nearly always one heavy import: an auth helper that brings the database client with it, a full SDK where one…</description>
+    </item>
+    <item>
+      <title>VirtualBox: The virtual machine has terminated unexpectedly during startup</title>
+      <link>https://fixmyerror.net/errors/virtualbox-terminated-unexpectedly-during-startup.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/virtualbox-terminated-unexpectedly-during-startup.html</guid>
+      <category>Virtualization</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>VirtualBox&apos;s VM process died before the guest started, and the dialog only reports an exit code; the cause is in the VM&apos;s own log. On Linux it is most often kernel modules missing after a kernel update or refused by Secure Boot, on Windows another hypervisor holding VT-x, and on either a corrupted…</description>
+    </item>
+    <item>
+      <title>wasm-opt: Bulk memory operations require bulk memory [--enable-bulk-memory]</title>
+      <link>https://fixmyerror.net/errors/wasm-opt-bulk-memory-operations-require-bulk-memory.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/wasm-opt-bulk-memory-operations-require-bulk-memory.html</guid>
+      <category>WebAssembly</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rust 1.87 started emitting bulk memory instructions for wasm32-unknown-unknown by default, following LLVM 20, and an older wasm-opt without that feature enabled rejects the module it is asked to optimise. The compiler output is fine; the post-processing step is behind. wasm-pack runs wasm-opt for…</description>
+    </item>
+    <item>
+      <title>You don&apos;t have write permissions for the /Library/Ruby/Gems/2.6.0 directory.</title>
+      <link>https://fixmyerror.net/errors/ruby-gem-you-dont-have-write-permissions.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/ruby-gem-you-dont-have-write-permissions.html</guid>
+      <category>Ruby</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>gem install is trying to write into the Ruby that came with the operating system, which belongs to root. On macOS that is Apple&apos;s Ruby 2.6, kept around for system scripts and protected by System Integrity Protection, so reaching for sudo is the wrong answer. Install a Ruby you own, through a…</description>
+    </item>
+    <item>
+      <title>Your app currently targets API level 34 and must target at least API level 35</title>
+      <link>https://fixmyerror.net/errors/google-play-must-target-api-level.html</link>
+      <guid isPermaLink="true">https://fixmyerror.net/errors/google-play-must-target-api-level.html</guid>
+      <category>Mobile</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Google Play raises the minimum targetSdkVersion every year, usually at the end of August, and turns away new apps and updates below it. Nothing in the app is broken: targetSdk is a statement that you have adopted that release&apos;s behaviour changes, and Play wants that statement to be recent. Raising…</description>
+    </item>
     <item>
       <title>[Violation] &apos;click&apos; handler took 412ms</title>
       <link>https://fixmyerror.net/errors/chrome-violation-handler-took-ms.html</link>
@@ -1319,294 +1607,6 @@
       <category>Logging</category>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>rsyslog reads the systemd journal through imjournal, which has its own rate limit: by default 20000 messages per 600 seconds. A burst above that is discarded from /var/log/messages and from anything rsyslog forwards, while the same lines are still in the journal. That is why journalctl shows…</description>
-    </item>
-    <item>
-      <title>Ruby: NoMethodError: undefined method &apos;name&apos; for nil</title>
-      <link>https://fixmyerror.net/errors/ruby-nomethoderror-undefined-method-for-nil.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ruby-nomethoderror-undefined-method-for-nil.html</guid>
-      <category>Ruby</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Something you expected to be an object was nil when you called a method on it. The line in the backtrace is where it was used, not where it became nil, so the real question is which lookup came back empty: a find_by with no match, a hash key that is a string where you used a symbol, an instance…</description>
-    </item>
-    <item>
-      <title>Rust: borrowed value does not live long enough (E0597)</title>
-      <link>https://fixmyerror.net/errors/rust-borrowed-value-does-not-live-long-enough-e0597.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/rust-borrowed-value-does-not-live-long-enough-e0597.html</guid>
-      <category>Rust</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A reference is being kept for longer than the value it points at exists. The compiler marks three places: where the borrow starts, where the value is dropped, and where the reference is still used afterwards. The usual shapes are returning a reference to a local variable, pushing a reference to a…</description>
-    </item>
-    <item>
-      <title>Rust: missing lifetime specifier (E0106)</title>
-      <link>https://fixmyerror.net/errors/rust-missing-lifetime-specifier-e0106.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/rust-missing-lifetime-specifier-e0106.html</guid>
-      <category>Rust</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A function returns a reference, or a struct holds one, and the compiler cannot tell what it borrows from. With one reference parameter it assumes the result borrows from that. With two or more, or none, it will not guess. The annotation does not make anything live longer, it only states which…</description>
-    </item>
-    <item>
-      <title>Slack API: missing_scope</title>
-      <link>https://fixmyerror.net/errors/slack-api-missing-scope.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/slack-api-missing-scope.html</guid>
-      <category>API</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The token is valid but was never granted the permission this method needs. The response tells you exactly what is wrong: needed lists the scope the method wants, provided lists what the token carries. The step people miss is that adding a scope in the app settings changes nothing for tokens…</description>
-    </item>
-    <item>
-      <title>SMTP: 550 5.4.1 Recipient address rejected: Access denied</title>
-      <link>https://fixmyerror.net/errors/smtp-550-5-4-1-recipient-address-rejected-access-denied.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/smtp-550-5-4-1-recipient-address-rejected-access-denied.html</guid>
-      <category>Email</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Despite the wording, nobody has blocked the sender. This is Microsoft 365 saying the recipient address does not exist in the receiving organisation&apos;s directory. A feature called Directory-Based Edge Blocking rejects mail for unknown recipients at the edge, before any spam filtering. For a sender…</description>
-    </item>
-    <item>
-      <title>SMTP: 550 5.7.515 Access denied, sending domain [example.com] does not meet</title>
-      <link>https://fixmyerror.net/errors/smtp-550-5-7-515-access-denied-sending-domain.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/smtp-550-5-7-515-access-denied-sending-domain.html</guid>
-      <category>Email</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Outlook.com, Hotmail and Live refused the message because the domain in the From header does not meet Microsoft&apos;s rules for high-volume senders, enforced since May 2025. Domains sending more than about 5,000 messages a day to those mailboxes need SPF and DKIM to pass and a DMARC record of at least…</description>
-    </item>
-    <item>
-      <title>systemd-resolved: DNSSEC validation failed for question example.com IN A</title>
-      <link>https://fixmyerror.net/errors/systemd-resolved-dnssec-validation-failed-no-signature.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/systemd-resolved-dnssec-validation-failed-no-signature.html</guid>
-      <category>DNS</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>systemd-resolved is validating DNSSEC itself, and the answer arrived without the signatures it needs (the line usually ends in no-signature). The domain is normally fine. The server it forwards to, often a home router, hotel network or corporate DNS proxy, strips or mangles DNSSEC records, so…</description>
-    </item>
-    <item>
-      <title>TCP: out of memory -- consider tuning tcp_mem</title>
-      <link>https://fixmyerror.net/errors/tcp-out-of-memory-consider-tuning-tcp-mem.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/tcp-out-of-memory-consider-tuning-tcp-mem.html</guid>
-      <category>Performance</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The kernel&apos;s TCP stack has hit its global memory ceiling, the third value of net.ipv4.tcp_mem, which is counted in pages across all sockets. The machine can have gigabytes free, because this is a separate budget. Once over it, the kernel prunes receive queues and drops segments, so the symptom is…</description>
-    </item>
-    <item>
-      <title>Telegram Bot API: 409 Conflict: terminated by other getUpdates request</title>
-      <link>https://fixmyerror.net/errors/telegram-bot-api-409-conflict-terminated-by-other-getupdates.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/telegram-bot-api-409-conflict-terminated-by-other-getupdates.html</guid>
-      <category>API</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Two processes are long polling with the same bot token, and Telegram only lets one of them hold the connection, so each keeps knocking the other off. Your code is almost never at fault. Look for a second copy: the old container still running during a rolling deploy, a bot left running on your…</description>
-    </item>
-    <item>
-      <title>TypeScript: Element implicitly has an &apos;any&apos; type because expression of type</title>
-      <link>https://fixmyerror.net/errors/ts7053-element-implicitly-has-an-any-type-index.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ts7053-element-implicitly-has-an-any-type-index.html</guid>
-      <category>TypeScript</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>This is TS7053. You indexed an object with a key the compiler cannot prove is one of its properties, typically a plain string from user input, Object.keys or a function parameter. Under noImplicitAny the result would be any, so it is reported. The message continues with &quot;can&apos;t be used to index…</description>
-    </item>
-    <item>
-      <title>TypeScript: This syntax is not allowed when &apos;erasableSyntaxOnly&apos; is enabled</title>
-      <link>https://fixmyerror.net/errors/ts1294-syntax-not-allowed-erasablesyntaxonly.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ts1294-syntax-not-allowed-erasablesyntaxonly.html</guid>
-      <category>TypeScript</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>This is TS1294. TypeScript 5.8 added erasableSyntaxOnly for projects that run .ts files directly, such as Node&apos;s built-in type stripping. Stripping can only delete type annotations, it cannot generate code, so any syntax with runtime behaviour is rejected: enum, namespace with values, constructor…</description>
-    </item>
-    <item>
-      <title>TypeScript: Top-level &apos;await&apos; expressions are only allowed when the &apos;module&apos;</title>
-      <link>https://fixmyerror.net/errors/ts1378-top-level-await-module-option.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ts1378-top-level-await-module-option.html</guid>
-      <category>TypeScript</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>This is TS1378. Top-level await only exists in ES modules, so the compiler refuses it when it is going to emit CommonJS or target a runtime older than ES2017. The message goes on to list the module settings that qualify. Fixing tsconfig is half of it: Node also has to load the output as a module…</description>
-    </item>
-    <item>
-      <title>umount: /mnt/data: target is busy</title>
-      <link>https://fixmyerror.net/errors/umount-target-is-busy.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/umount-target-is-busy.html</guid>
-      <category>Storage</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Something still has the filesystem in use, and it is often not an open file. A shell whose current directory is inside the mount is enough, as is a process started from there, a nested mount underneath, a loop device, swap on the volume, an NFS export, or a container that bind-mounted the path…</description>
-    </item>
-    <item>
-      <title>Vagrant was unable to mount VirtualBox shared folders</title>
-      <link>https://fixmyerror.net/errors/vagrant-unable-to-mount-virtualbox-shared-folders.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/vagrant-unable-to-mount-virtualbox-shared-folders.html</guid>
-      <category>Virtualization</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The virtual machine booted, but the guest has no working vboxsf filesystem driver, so /vagrant cannot be mounted. That driver comes from the VirtualBox Guest Additions, which are kernel modules built for one specific kernel inside the guest. A box whose additions are much older than your…</description>
-    </item>
-    <item>
-      <title>WARNING: ThreadSanitizer: data race (pid=12345)</title>
-      <link>https://fixmyerror.net/errors/threadsanitizer-data-race.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/threadsanitizer-data-race.html</guid>
-      <category>C++</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Two threads touched the same memory without synchronisation and at least one of them wrote to it. The report gives two stacks: the access that tripped the check and the earlier conflicting one, plus where the memory was allocated. It is a real bug even if the program has never visibly misbehaved…</description>
-    </item>
-    <item>
-      <title>Winston: [winston] Attempt to write logs with no transports</title>
-      <link>https://fixmyerror.net/errors/winston-attempt-to-write-logs-with-no-transports.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/winston-attempt-to-write-logs-with-no-transports.html</guid>
-      <category>Logging</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A logger was used that has nowhere to write. It usually means you called the default winston export (winston.info) while your transports were added to a separate logger made with createLogger, or two copies of winston are installed and the configured one is not the one being imported. It also…</description>
-    </item>
-    <item>
-      <title>.NET: NETSDK1004: Assets file &apos;obj/project.assets.json&apos; not found</title>
-      <link>https://fixmyerror.net/errors/dotnet-netsdk1004-assets-file-project-assets-json-not-found.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/dotnet-netsdk1004-assets-file-project-assets-json-not-found.html</guid>
-      <category>C#</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The build needs the dependency graph that restore writes to obj/, and it is not there. Usually the build was run with --no-restore, by design in CI or a Dockerfile, and the restore step that was meant to come first either ran for a different project path or ran in a different layer or working…</description>
-    </item>
-    <item>
-      <title>Airflow: DagBag import timeout for /opt/airflow/dags/etl.py after 30.0s</title>
-      <link>https://fixmyerror.net/errors/airflow-dagbag-import-timeout.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/airflow-dagbag-import-timeout.html</guid>
-      <category>BigData</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The scheduler re-parses every DAG file every few seconds and gives each file 30 seconds by default. The file was not slow to import because of its size: top-level code in it is doing real work at parse time, typically a Variable.get(), a database query or an HTTP call to build the task list…</description>
-    </item>
-    <item>
-      <title>Ansible: [WARNING]: Could not match supplied host pattern, ignoring: webservers</title>
-      <link>https://fixmyerror.net/errors/ansible-could-not-match-supplied-host-pattern.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ansible-could-not-match-supplied-host-pattern.html</guid>
-      <category>Ansible</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The play&apos;s hosts line names a group or host that the inventory Ansible loaded does not contain, so the play runs against nothing and finishes green with &quot;skipping: no hosts matched&quot;. The pattern is usually right and the inventory is wrong: the command picked up the default /etc/ansible/hosts…</description>
-    </item>
-    <item>
-      <title>Ansible: ERROR! A worker was found in a dead state</title>
-      <link>https://fixmyerror.net/errors/ansible-a-worker-was-found-in-a-dead-state.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ansible-a-worker-was-found-in-a-dead-state.html</guid>
-      <category>Ansible</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Ansible forks one worker process per host in a batch, and one of them died without reporting back. On Linux the usual reason is the kernel&apos;s OOM killer taking out a fork when forks is set high on a small controller, or a module pulling in a large file as a variable. On macOS it is Objective-C fork…</description>
-    </item>
-    <item>
-      <title>Ansible: MODULE FAILURE See stdout/stderr for the exact error</title>
-      <link>https://fixmyerror.net/errors/ansible-module-failure-see-stdout-stderr.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ansible-module-failure-see-stdout-stderr.html</guid>
-      <category>Ansible</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The module was copied to the target and executed, but it crashed before it could print the JSON that Ansible expects back. The message is a wrapper; the cause is in the module_stdout and module_stderr fields that -vvv reveals. Most often the remote Python is missing, too old for the collection, or…</description>
-    </item>
-    <item>
-      <title>ASP.NET Core: HTTP Error 500.30 - ASP.NET Core app failed to start</title>
-      <link>https://fixmyerror.net/errors/aspnet-core-http-error-500-30-app-failed-to-start.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/aspnet-core-http-error-500-30-app-failed-to-start.html</guid>
-      <category>C#</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>IIS, or Azure App Service, started the process in-process and it threw before Kestrel began listening, so the ASP.NET Core Module returns this page instead of your app. The exception is not on the page; it is in the Windows Application event log and, if stdout logging is on, in the logs folder…</description>
-    </item>
-    <item>
-      <title>Cypress: cy.visit() failed trying to load: http://localhost:3000/</title>
-      <link>https://fixmyerror.net/errors/cypress-cy-visit-failed-trying-to-load.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/cypress-cy-visit-failed-trying-to-load.html</guid>
-      <category>Testing</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Cypress made an HTTP request to the URL before opening it in the browser and got a connection refused or a non-2xx status. In CI the overwhelming cause is a race: the dev server is started in the background and the tests begin before it is listening. Locally it is a server that is not running at…</description>
-    </item>
-    <item>
-      <title>EF Core: A second operation was started on this context instance</title>
-      <link>https://fixmyerror.net/errors/efcore-second-operation-started-on-this-context-instance.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/efcore-second-operation-started-on-this-context-instance.html</guid>
-      <category>C#</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A DbContext is not thread safe and refuses to run two queries at once. The usual shape is Task.WhenAll over several queries on the same context, or a forgotten await that lets the next line start before the previous query finishes. In ASP.NET Core the subtler version is a singleton service holding…</description>
-    </item>
-    <item>
-      <title>ethers: network changed: 1 =&gt; 11155111 (event=&quot;changed&quot;, code=NETWORK_ERROR)</title>
-      <link>https://fixmyerror.net/errors/ethers-network-changed-network-error.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/ethers-network-changed-network-error.html</guid>
-      <category>Web3</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>An ethers provider pins the chain it detected when it was created, and refuses to carry on when the wallet underneath it switches to another network, because contract addresses and chain ids would no longer line up. The user changed network in MetaMask, or the dapp asked them to with…</description>
-    </item>
-    <item>
-      <title>GitHub Actions: Error: Process completed with exit code 1.</title>
-      <link>https://fixmyerror.net/errors/github-actions-process-completed-with-exit-code-1.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/github-actions-process-completed-with-exit-code-1.html</guid>
-      <category>CI/CD</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>This line is the runner reporting that a run step&apos;s shell exited non-zero; the actual failure is further up in that step&apos;s log. When the same commands pass locally, the difference is usually the shell: Actions runs bash with -e and -o pipefail, so a command that fails in the middle of a pipe, or a…</description>
-    </item>
-    <item>
-      <title>GitLab CI: ERROR: Job failed (system failure): prepare environment</title>
-      <link>https://fixmyerror.net/errors/gitlab-ci-job-failed-system-failure-prepare-environment.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/gitlab-ci-job-failed-system-failure-prepare-environment.html</guid>
-      <category>CI/CD</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The runner could not get a shell ready before your script started, so the failure is on the runner host, not in your .gitlab-ci.yml. With the shell executor the cause is almost always the gitlab-runner user&apos;s login profile: Ubuntu&apos;s default .bash_logout runs clear_console, which fails in a…</description>
-    </item>
-    <item>
-      <title>Grafana: {&quot;message&quot;:&quot;invalid API key&quot;}</title>
-      <link>https://fixmyerror.net/errors/grafana-invalid-api-key.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/grafana-invalid-api-key.html</guid>
-      <category>Monitoring</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Grafana rejected the bearer token sent to its HTTP API. Beyond the plain typo, two things cause this in otherwise working automation. Legacy API keys were deprecated in Grafana 9 and removed in later releases in favour of service account tokens, so a long-lived provisioning script breaks on…</description>
-    </item>
-    <item>
-      <title>gRPC: ALREADY_EXISTS (code 6)</title>
-      <link>https://fixmyerror.net/errors/grpc-already-exists-code-6.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/grpc-already-exists-code-6.html</guid>
-      <category>gRPC</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A create call collided with an entity that is already there. Seen once, it is a duplicate name or id in the request. Seen in bursts, it is nearly always a retry: the first attempt succeeded on the server but the client timed out or the connection dropped before the response arrived, and the…</description>
-    </item>
-    <item>
-      <title>gRPC: NOT_FOUND (code 5)</title>
-      <link>https://fixmyerror.net/errors/grpc-not-found-code-5.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/grpc-not-found-code-5.html</guid>
-      <category>gRPC</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The server ran the handler and reported that the thing the request named does not exist: a user id, a resource name, a file. It is an application status, not a transport one, so the connection, the TLS and the routing are all fine. Do not confuse it with a missing method or a proxy returning a 404…</description>
-    </item>
-    <item>
-      <title>gRPC: OUT_OF_RANGE (code 11)</title>
-      <link>https://fixmyerror.net/errors/grpc-out-of-range-code-11.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/grpc-out-of-range-code-11.html</guid>
-      <category>gRPC</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The request was well formed but asked for something past the end: a page token beyond the last page, a byte offset past the file length, a timestamp outside the retained window. It differs from INVALID_ARGUMENT in that the same request would have been valid at a different moment or against a…</description>
-    </item>
-    <item>
-      <title>JavaScript: Invalid regular expression: /\-/u: Invalid escape</title>
-      <link>https://fixmyerror.net/errors/js-regex-invalid-escape-with-unicode-flag.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/js-regex-invalid-escape-with-unicode-flag.html</guid>
-      <category>Regex</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Without the u flag, JavaScript quietly treats a backslash before an ordinary character as that character, so \- and \: have always worked. With the u or v flag the grammar is strict: only syntax characters and the defined escapes may follow a backslash, and anything else is a SyntaxError. The…</description>
-    </item>
-    <item>
-      <title>Jenkins: RejectedAccessException: Scripts not permitted to use method</title>
-      <link>https://fixmyerror.net/errors/jenkins-rejected-access-exception-scripts-not-permitted.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/jenkins-rejected-access-exception-scripts-not-permitted.html</guid>
-      <category>CI/CD</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Declarative and scripted pipelines run in the Groovy sandbox, which only allows methods on an approved list. The pipeline called something outside it, often an ordinary Java method such as String.execute, a Date formatter or a static helper in a shared library class, and the sandbox stopped it. It…</description>
-    </item>
-    <item>
-      <title>Jest: Test environment jest-environment-jsdom cannot be found</title>
-      <link>https://fixmyerror.net/errors/jest-test-environment-jest-environment-jsdom-cannot-be-found.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/jest-test-environment-jest-environment-jsdom-cannot-be-found.html</guid>
-      <category>Testing</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Jest 28 stopped bundling the jsdom environment, so a config that says testEnvironment: &apos;jsdom&apos; now needs jest-environment-jsdom installed as a separate dev dependency, with a major version matching Jest. It appears right after a Jest upgrade and in fresh clones where the lock file was regenerated…</description>
-    </item>
-    <item>
-      <title>OpenTelemetry Collector: error decoding &apos;exporters&apos;: unknown type: &quot;logging&quot;</title>
-      <link>https://fixmyerror.net/errors/otel-collector-error-decoding-exporters-unknown-type-logging.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/otel-collector-error-decoding-exporters-unknown-type-logging.html</guid>
-      <category>Monitoring</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The logging exporter, which most tutorials still show, was deprecated in favour of the debug exporter and then removed from the collector distributions in 2024, so a config that worked on last year&apos;s image fails to start on the current one. The same message with a different name means the…</description>
-    </item>
-    <item>
-      <title>Prometheus: expected a valid start token, got &quot;&lt;&quot; (&quot;INVALID&quot;) while parsing</title>
-      <link>https://fixmyerror.net/errors/prometheus-expected-a-valid-start-token-got-invalid.html</link>
-      <guid isPermaLink="true">https://fixmyerror.net/errors/prometheus-expected-a-valid-start-token-got-invalid.html</guid>
-      <category>Monitoring</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The scrape got a 200 response but the body starts with an angle bracket, so Prometheus received HTML rather than the text exposition format. That means the path is wrong (the app serves metrics at /actuator/prometheus or /api/metrics, not /metrics), a login page or SSO proxy answered instead of…</description>
     </item>
   </channel>
 </rss>
